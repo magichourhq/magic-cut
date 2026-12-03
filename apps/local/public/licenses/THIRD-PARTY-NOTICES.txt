@@ -1,0 +1,2771 @@
+MAGIC CUT BY MAGIC HOUR: THIRD-PARTY NOTICES
+Full license texts, original package notices, pinned source archives and hashes accompany this file.
+OpenCut Classic source: MIT. Copyright 2025-2026 OpenCut. See OpenCut-Classic-LICENSE.txt.
+This inventory is not a patent clearance or a legal opinion. Separate licenses retain their own terms.
+
+@babel/code-frame@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/code-frame
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_code-frame_7.29.7__node_modules__babel_code-frame/LICENSE
+
+@babel/compat-data@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/compat-data
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_compat-data_7.29.7__node_modules__babel_compat-data/LICENSE
+
+@babel/core@7.29.16
+Declared license: MIT
+Installation: node_modules/@babel/core
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_core_7.29.16__node_modules__babel_core/LICENSE
+
+@babel/generator@7.29.16
+Declared license: MIT
+Installation: node_modules/@babel/generator
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_generator_7.29.16__node_modules__babel_generator/LICENSE
+
+@babel/helper-compilation-targets@7.29.13
+Declared license: MIT
+Installation: node_modules/@babel/helper-compilation-targets
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-compilation-targets_7.29.13__node_modules__babel_helper-compilation-targets/LICENSE
+
+@babel/helper-globals@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/helper-globals
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-globals_7.29.7__node_modules__babel_helper-globals/LICENSE
+
+@babel/helper-module-imports@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/helper-module-imports
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-module-imports_7.29.7__node_modules__babel_helper-module-imports/LICENSE
+
+@babel/helper-module-transforms@7.29.16
+Declared license: MIT
+Installation: node_modules/@babel/helper-module-transforms
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-module-transforms_7.29.16__node_modules__babel_helper-module-transforms/LICENSE
+
+@babel/helper-plugin-utils@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/helper-plugin-utils
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-plugin-utils_7.29.7__node_modules__babel_helper-plugin-utils/LICENSE
+
+@babel/helper-string-parser@7.29.15
+Declared license: MIT
+Installation: node_modules/@babel/helper-string-parser
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-string-parser_7.29.15__node_modules__babel_helper-string-parser/LICENSE
+
+@babel/helper-validator-identifier@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/helper-validator-identifier
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-validator-identifier_7.29.7__node_modules__babel_helper-validator-identifier/LICENSE
+
+@babel/helper-validator-option@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/helper-validator-option
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helper-validator-option_7.29.7__node_modules__babel_helper-validator-option/LICENSE
+
+@babel/helpers@7.29.16
+Declared license: MIT
+Installation: node_modules/@babel/helpers
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_helpers_7.29.16__node_modules__babel_helpers/LICENSE
+
+@babel/parser@7.29.15
+Declared license: MIT
+Installation: node_modules/@babel/parser
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_parser_7.29.15__node_modules__babel_parser/LICENSE
+
+@babel/plugin-transform-react-jsx-self@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/plugin-transform-react-jsx-self
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_plugin-transform-react-jsx-self_7.29.7__node_modules__babel_plugin-transform-react-jsx-self/LICENSE
+
+@babel/plugin-transform-react-jsx-source@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/plugin-transform-react-jsx-source
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_plugin-transform-react-jsx-source_7.29.7__node_modules__babel_plugin-transform-react-jsx-source/LICENSE
+
+@babel/runtime@7.29.16
+Declared license: MIT
+Installation: node_modules/@babel/runtime
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_runtime_7.29.16__node_modules__babel_runtime/LICENSE
+
+@babel/template@7.29.7
+Declared license: MIT
+Installation: node_modules/@babel/template
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_template_7.29.7__node_modules__babel_template/LICENSE
+
+@babel/traverse@7.29.16
+Declared license: MIT
+Installation: node_modules/@babel/traverse
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_traverse_7.29.16__node_modules__babel_traverse/LICENSE
+
+@babel/types@7.29.15
+Declared license: MIT
+Installation: node_modules/@babel/types
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_babel_types_7.29.15__node_modules__babel_types/LICENSE
+
+@esbuild/linux-arm64@0.28.1
+Declared license: MIT
+Installation: node_modules/@esbuild/linux-arm64
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+@floating-ui/core@1.8.0
+Declared license: MIT
+Installation: node_modules/@floating-ui/core
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_floating-ui_core_1.8.0__node_modules__floating-ui_core/LICENSE
+
+@floating-ui/dom@1.8.0
+Declared license: MIT
+Installation: node_modules/@floating-ui/dom
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_floating-ui_dom_1.8.0__node_modules__floating-ui_dom/LICENSE
+
+@floating-ui/react-dom@2.1.9
+Declared license: MIT
+Installation: node_modules/@floating-ui/react-dom
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_floating-ui_react-dom_2.1.9__node_modules__floating-ui_react-dom/LICENSE
+
+@floating-ui/utils@0.2.12
+Declared license: MIT
+Installation: node_modules/@floating-ui/utils
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_floating-ui_utils_0.2.12__node_modules__floating-ui_utils/LICENSE
+
+@hello-pangea/dnd@18.0.1
+Declared license: Apache-2.0
+Installation: node_modules/@hello-pangea/dnd
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_hello-pangea_dnd_18.0.1__node_modules__hello-pangea_dnd/LICENSE
+
+@hugeicons/core-free-icons@3.3.0
+Declared license: MIT
+Installation: node_modules/@hugeicons/core-free-icons
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_hugeicons_core-free-icons_3.3.0__node_modules__hugeicons_core-free-icons/VENDOR-LICENSE.txt
+Fallback provenance: The core-free-icons tarball declares MIT and author Hugeicons but omits the full text. Preserve the installed same-vendor MIT notice and core package metadata. Source: node_modules/@hugeicons/react/LICENSE.md
+
+@hugeicons/react@1.1.6
+Declared license: MIT
+Installation: node_modules/@hugeicons/react
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_hugeicons_react_1.1.6__node_modules__hugeicons_react/LICENSE.md
+
+@huggingface/jinja@0.5.13
+Declared license: MIT
+Installation: node_modules/@huggingface/jinja
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_huggingface_jinja_0.5.13__node_modules__huggingface_jinja/LICENSE
+
+@huggingface/transformers@3.8.1
+Declared license: Apache-2.0
+Installation: node_modules/@huggingface/transformers
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_huggingface_transformers_3.8.1__node_modules__huggingface_transformers/LICENSE
+
+@img/colour@1.1.0
+Declared license: MIT
+Installation: node_modules/@img/colour
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_img_colour_1.1.0__node_modules__img_colour/LICENSE.md
+
+@img/sharp-libvips-linux-arm64@1.2.4
+Declared license: LGPL-3.0-or-later
+Installation: node_modules/@img/sharp-libvips-linux-arm64
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+@img/sharp-linux-arm64@0.34.5
+Declared license: Apache-2.0
+Installation: node_modules/@img/sharp-linux-arm64
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_img_sharp-linux-arm64_0.34.5__node_modules__img_sharp-linux-arm64/LICENSE
+
+@isaacs/fs-minipass@4.0.1
+Declared license: ISC
+Installation: node_modules/@isaacs/fs-minipass
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_isaacs_fs-minipass_4.0.1__node_modules__isaacs_fs-minipass/LICENSE
+
+@jridgewell/gen-mapping@0.3.13
+Declared license: MIT
+Installation: node_modules/@jridgewell/gen-mapping
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_jridgewell_gen-mapping_0.3.13__node_modules__jridgewell_gen-mapping/LICENSE
+
+@jridgewell/remapping@2.3.5
+Declared license: MIT
+Installation: node_modules/@jridgewell/remapping
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_jridgewell_remapping_2.3.5__node_modules__jridgewell_remapping/LICENSE
+
+@jridgewell/resolve-uri@3.1.3
+Declared license: MIT
+Installation: node_modules/@jridgewell/resolve-uri
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_jridgewell_resolve-uri_3.1.3__node_modules__jridgewell_resolve-uri/LICENSE
+
+@jridgewell/sourcemap-codec@1.6.0
+Declared license: MIT
+Installation: node_modules/@jridgewell/sourcemap-codec
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_jridgewell_sourcemap-codec_1.6.0__node_modules__jridgewell_sourcemap-codec/LICENSE
+
+@jridgewell/trace-mapping@0.3.31
+Declared license: MIT
+Installation: node_modules/@jridgewell/trace-mapping
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_jridgewell_trace-mapping_0.3.31__node_modules__jridgewell_trace-mapping/LICENSE
+
+@mediabunny/aac-encoder@1.66.5
+Declared license: MPL-2.0
+Installation: node_modules/@mediabunny/aac-encoder
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_mediabunny_aac-encoder_1.66.5__node_modules__mediabunny_aac-encoder/LICENSE, packages/_mediabunny_aac-encoder_1.66.5__node_modules__mediabunny_aac-encoder/licenses/ffmpeg/COPYING.LGPLv2.1, packages/_mediabunny_aac-encoder_1.66.5__node_modules__mediabunny_aac-encoder/licenses/ffmpeg/LICENSE.md
+
+@protobufjs/aspromise@1.1.2
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/aspromise
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_aspromise_1.1.2__node_modules__protobufjs_aspromise/LICENSE
+
+@protobufjs/base64@1.1.2
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/base64
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_base64_1.1.2__node_modules__protobufjs_base64/LICENSE
+
+@protobufjs/codegen@2.0.5
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/codegen
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_codegen_2.0.5__node_modules__protobufjs_codegen/LICENSE
+
+@protobufjs/eventemitter@1.1.1
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/eventemitter
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_eventemitter_1.1.1__node_modules__protobufjs_eventemitter/LICENSE
+
+@protobufjs/fetch@1.1.1
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/fetch
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_fetch_1.1.1__node_modules__protobufjs_fetch/LICENSE
+
+@protobufjs/float@1.0.2
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/float
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_float_1.0.2__node_modules__protobufjs_float/LICENSE
+
+@protobufjs/path@1.1.2
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/path
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_path_1.1.2__node_modules__protobufjs_path/LICENSE
+
+@protobufjs/pool@1.1.0
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/pool
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_pool_1.1.0__node_modules__protobufjs_pool/LICENSE
+
+@protobufjs/utf8@1.1.2
+Declared license: BSD-3-Clause
+Installation: node_modules/@protobufjs/utf8
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_protobufjs_utf8_1.1.2__node_modules__protobufjs_utf8/LICENSE
+
+@radix-ui/number@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/number
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_number_1.1.1__node_modules__radix-ui_number/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/primitive@1.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_primitive_1.1.3__node_modules__radix-ui_primitive/LICENSE
+
+@radix-ui/react-accessible-icon@1.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-accessible-icon
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-accessible-icon_1.1.7__node_modules__radix-ui_react-accessible-icon/LICENSE
+
+@radix-ui/react-accordion@1.2.12
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-accordion
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-accordion_1.2.12__node_modules__radix-ui_react-accordion/LICENSE
+
+@radix-ui/react-alert-dialog@1.1.15
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-alert-dialog
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-alert-dialog_1.1.15__node_modules__radix-ui_react-alert-dialog/LICENSE
+
+@radix-ui/react-arrow@1.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-arrow
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-arrow_1.1.7__node_modules__radix-ui_react-arrow/LICENSE
+
+@radix-ui/react-aspect-ratio@1.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-aspect-ratio
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-aspect-ratio_1.1.7__node_modules__radix-ui_react-aspect-ratio/LICENSE
+
+@radix-ui/react-avatar@1.1.10
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-avatar
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-avatar_1.1.10__node_modules__radix-ui_react-avatar/LICENSE
+
+@radix-ui/react-checkbox@1.3.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-checkbox
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-checkbox_1.3.3__node_modules__radix-ui_react-checkbox/LICENSE
+
+@radix-ui/react-collapsible@1.1.12
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-collapsible
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-collapsible_1.1.12__node_modules__radix-ui_react-collapsible/LICENSE
+
+@radix-ui/react-collection@1.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-collection
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-collection_1.1.7__node_modules__radix-ui_react-collection/LICENSE
+
+@radix-ui/react-compose-refs@1.1.2
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-compose-refs
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-compose-refs_1.1.2__node_modules__radix-ui_react-compose-refs/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-context-menu@2.2.16
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-context-menu
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-context-menu_2.2.16__node_modules__radix-ui_react-context-menu/LICENSE
+
+@radix-ui/react-context@1.1.2
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-context
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-context_1.1.2__node_modules__radix-ui_react-context/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-dialog@1.1.15
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dialog
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-dialog_1.1.15__node_modules__radix-ui_react-dialog/LICENSE
+
+@radix-ui/react-direction@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-direction
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-direction_1.1.1__node_modules__radix-ui_react-direction/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-dismissable-layer@1.1.11
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dismissable-layer
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-dismissable-layer_1.1.11__node_modules__radix-ui_react-dismissable-layer/LICENSE
+
+@radix-ui/react-dropdown-menu@2.1.16
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dropdown-menu
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-dropdown-menu_2.1.16__node_modules__radix-ui_react-dropdown-menu/LICENSE
+
+@radix-ui/react-focus-guards@1.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-focus-guards
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-focus-guards_1.1.3__node_modules__radix-ui_react-focus-guards/LICENSE
+
+@radix-ui/react-focus-scope@1.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-focus-scope
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-focus-scope_1.1.7__node_modules__radix-ui_react-focus-scope/LICENSE
+
+@radix-ui/react-form@0.1.8
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-form
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-form_0.1.8__node_modules__radix-ui_react-form/LICENSE
+
+@radix-ui/react-hover-card@1.1.15
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-hover-card
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-hover-card_1.1.15__node_modules__radix-ui_react-hover-card/LICENSE
+
+@radix-ui/react-id@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-id
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-id_1.1.1__node_modules__radix-ui_react-id/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-label@2.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-label
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-label_2.1.7__node_modules__radix-ui_react-label/LICENSE
+
+@radix-ui/react-menu@2.1.16
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-menu
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-menu_2.1.16__node_modules__radix-ui_react-menu/LICENSE
+
+@radix-ui/react-menubar@1.1.16
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-menubar
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-menubar_1.1.16__node_modules__radix-ui_react-menubar/LICENSE
+
+@radix-ui/react-navigation-menu@1.2.14
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-navigation-menu
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-navigation-menu_1.2.14__node_modules__radix-ui_react-navigation-menu/LICENSE
+
+@radix-ui/react-one-time-password-field@0.1.8
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-one-time-password-field
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-one-time-password-field_0.1.8__node_modules__radix-ui_react-one-time-password-field/LICENSE
+
+@radix-ui/react-password-toggle-field@0.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-password-toggle-field
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-password-toggle-field_0.1.3__node_modules__radix-ui_react-password-toggle-field/LICENSE
+
+@radix-ui/react-popover@1.1.15
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-popover
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-popover_1.1.15__node_modules__radix-ui_react-popover/LICENSE
+
+@radix-ui/react-popper@1.2.8
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-popper
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-popper_1.2.8__node_modules__radix-ui_react-popper/LICENSE
+
+@radix-ui/react-portal@1.1.9
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-portal
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-portal_1.1.9__node_modules__radix-ui_react-portal/LICENSE
+
+@radix-ui/react-presence@1.1.5
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-presence
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-presence_1.1.5__node_modules__radix-ui_react-presence/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-accordion/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-accordion_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-alert-dialog/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-alert-dialog_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-arrow/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-arrow_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-aspect-ratio/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-aspect-ratio_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-avatar/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-avatar_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-checkbox/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-checkbox_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-collapsible/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-collapsible_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-collection/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-collection_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-context-menu/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-context-menu_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dialog/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-dialog_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dismissable-layer/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-dismissable-layer_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dropdown-menu/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-dropdown-menu_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-focus-scope/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-focus-scope_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-form/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-form_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-hover-card/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-hover-card_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-label/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-label_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-menu/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-menu_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-menubar/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-menubar_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-navigation-menu/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-navigation-menu_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-one-time-password-field/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-one-time-password-field_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-password-toggle-field/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-password-toggle-field_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-popover/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-popover_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-popper/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-popper_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-portal/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-portal_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-progress/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-progress_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-radio-group/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-radio-group_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-roving-focus_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-scroll-area/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-scroll-area_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-select/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-select_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-slider/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-slider_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-switch/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-switch_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-tabs/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-tabs_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toast/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-toast_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-toggle-group_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-toggle_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-toolbar_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-tooltip/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-tooltip_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-visually-hidden/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules__radix-ui_react-visually-hidden_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.3
+Declared license: MIT
+Installation: node_modules/radix-ui/node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.3__node_modules_radix-ui_node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-primitive@2.1.4
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-primitive
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-primitive_2.1.4__node_modules__radix-ui_react-primitive/LICENSE
+
+@radix-ui/react-progress@1.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-progress
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-progress_1.1.7__node_modules__radix-ui_react-progress/LICENSE
+
+@radix-ui/react-radio-group@1.3.8
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-radio-group
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-radio-group_1.3.8__node_modules__radix-ui_react-radio-group/LICENSE
+
+@radix-ui/react-roving-focus@1.1.11
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-roving-focus
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-roving-focus_1.1.11__node_modules__radix-ui_react-roving-focus/LICENSE
+
+@radix-ui/react-scroll-area@1.2.10
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-scroll-area
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-scroll-area_1.2.10__node_modules__radix-ui_react-scroll-area/LICENSE
+
+@radix-ui/react-select@2.2.6
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-select
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-select_2.2.6__node_modules__radix-ui_react-select/LICENSE
+
+@radix-ui/react-separator@1.1.7
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-separator
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-separator_1.1.7__node_modules__radix-ui_react-toolbar_node_modules__radix-ui_react-separator/LICENSE
+
+@radix-ui/react-separator@1.1.7
+Declared license: MIT
+Installation: node_modules/radix-ui/node_modules/@radix-ui/react-separator
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-separator_1.1.7__node_modules_radix-ui_node_modules__radix-ui_react-separator/LICENSE
+
+@radix-ui/react-separator@1.1.8
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-separator
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-separator_1.1.8__node_modules__radix-ui_react-separator/LICENSE
+
+@radix-ui/react-slider@1.3.6
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-slider
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slider_1.3.6__node_modules__radix-ui_react-slider/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-accordion/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-accordion_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-alert-dialog/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-alert-dialog_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-arrow/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-arrow_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-aspect-ratio/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-aspect-ratio_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-avatar/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-avatar_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-checkbox/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-checkbox_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-collapsible/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-collapsible_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-collection/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-collection_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-context-menu/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-context-menu_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dialog/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-dialog_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dismissable-layer/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-dismissable-layer_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-dropdown-menu/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-dropdown-menu_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-focus-scope/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-focus-scope_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-form/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-form_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-hover-card/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-hover-card_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-label/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-label_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-menu/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-menu_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-menubar/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-menubar_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-navigation-menu/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-navigation-menu_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-one-time-password-field/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-one-time-password-field_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-password-toggle-field/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-password-toggle-field_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-popover/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-popover_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-popper/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-popper_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-portal/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-portal_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-progress/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-progress_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-radio-group/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-radio-group_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-roving-focus_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-scroll-area/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-scroll-area_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-select/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-select_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-slider/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-slider_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-switch/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-switch_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-tabs/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-tabs_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toast/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-toast_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-toggle-group_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-toggle_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-toolbar_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-tooltip/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-tooltip_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-visually-hidden/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules__radix-ui_react-visually-hidden_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.3
+Declared license: MIT
+Installation: node_modules/radix-ui/node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.3__node_modules_radix-ui_node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-slot@1.2.4
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-slot
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-slot_1.2.4__node_modules__radix-ui_react-slot/LICENSE
+
+@radix-ui/react-switch@1.2.6
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-switch
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-switch_1.2.6__node_modules__radix-ui_react-switch/LICENSE
+
+@radix-ui/react-tabs@1.1.13
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-tabs
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-tabs_1.1.13__node_modules__radix-ui_react-tabs/LICENSE
+
+@radix-ui/react-toast@1.2.15
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toast
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-toast_1.2.15__node_modules__radix-ui_react-toast/LICENSE
+
+@radix-ui/react-toggle-group@1.1.11
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toggle-group
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-toggle-group_1.1.11__node_modules__radix-ui_react-toggle-group/LICENSE
+
+@radix-ui/react-toggle@1.1.10
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toggle
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-toggle_1.1.10__node_modules__radix-ui_react-toggle/LICENSE
+
+@radix-ui/react-toolbar@1.1.11
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-toolbar
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-toolbar_1.1.11__node_modules__radix-ui_react-toolbar/LICENSE
+
+@radix-ui/react-tooltip@1.2.8
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-tooltip
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-tooltip_1.2.8__node_modules__radix-ui_react-tooltip/LICENSE
+
+@radix-ui/react-use-callback-ref@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-callback-ref
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-use-callback-ref_1.1.1__node_modules__radix-ui_react-use-callback-ref/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-use-controllable-state@1.2.2
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-controllable-state
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-use-controllable-state_1.2.2__node_modules__radix-ui_react-use-controllable-state/LICENSE
+
+@radix-ui/react-use-effect-event@0.0.2
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-effect-event
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-use-effect-event_0.0.2__node_modules__radix-ui_react-use-effect-event/LICENSE
+
+@radix-ui/react-use-escape-keydown@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-escape-keydown
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-use-escape-keydown_1.1.1__node_modules__radix-ui_react-use-escape-keydown/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-use-is-hydrated@0.1.0
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-is-hydrated
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-use-is-hydrated_0.1.0__node_modules__radix-ui_react-use-is-hydrated/LICENSE
+
+@radix-ui/react-use-layout-effect@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-layout-effect
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-use-layout-effect_1.1.1__node_modules__radix-ui_react-use-layout-effect/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-use-previous@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-previous
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-use-previous_1.1.1__node_modules__radix-ui_react-use-previous/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-use-rect@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-rect
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_react-use-rect_1.1.1__node_modules__radix-ui_react-use-rect/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-use-size@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-use-size
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-use-size_1.1.1__node_modules__radix-ui_react-use-size/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@radix-ui/react-visually-hidden@1.2.3
+Declared license: MIT
+Installation: node_modules/@radix-ui/react-visually-hidden
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/_radix-ui_react-visually-hidden_1.2.3__node_modules__radix-ui_react-visually-hidden/LICENSE
+
+@radix-ui/rect@1.1.1
+Declared license: MIT
+Installation: node_modules/@radix-ui/rect
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_radix-ui_rect_1.1.1__node_modules__radix-ui_rect/VENDOR-LICENSE.txt
+Fallback provenance: The tarball omits its license file. Preserve the installed same-repository WorkOS MIT notice. Source: node_modules/@radix-ui/react-dialog/LICENSE
+
+@rolldown/pluginutils@1.0.0-beta.38
+Declared license: MIT
+Installation: node_modules/@rolldown/pluginutils
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_rolldown_pluginutils_1.0.0-beta.38__node_modules__rolldown_pluginutils/LICENSE
+
+@rollup/plugin-virtual@3.0.3
+Declared license: MIT
+Installation: node_modules/@rollup/plugin-virtual
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_rollup_plugin-virtual_3.0.3__node_modules__rollup_plugin-virtual/LICENSE
+
+@rollup/rollup-linux-arm64-gnu@4.69.2
+Declared license: MIT
+Installation: node_modules/@rollup/rollup-linux-arm64-gnu
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_rollup_rollup-linux-arm64-gnu_4.69.2__node_modules__rollup_rollup-linux-arm64-gnu/LICENSE.md
+
+@swc/core-linux-arm64-gnu@1.16.22
+Declared license: Apache-2.0 AND MIT
+Installation: node_modules/@swc/core-linux-arm64-gnu
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_swc_core-linux-arm64-gnu_1.16.22__node_modules__swc_core-linux-arm64-gnu/LICENSE
+
+@swc/core@1.16.22
+Declared license: Apache-2.0
+Installation: node_modules/@swc/core
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_swc_core_1.16.22__node_modules__swc_core/LICENSE
+
+@swc/counter@0.1.3
+Declared license: Apache-2.0
+Installation: node_modules/@swc/counter
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+@swc/types@0.1.28
+Declared license: Apache-2.0
+Installation: node_modules/@swc/types
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_swc_types_0.1.28__node_modules__swc_types/LICENSE
+
+@swc/wasm@1.16.22
+Declared license: Apache-2.0
+Installation: node_modules/@swc/wasm
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_swc_wasm_1.16.22__node_modules__swc_wasm/LICENSE
+
+@tailwindcss/node@4.2.1
+Declared license: MIT
+Installation: node_modules/@tailwindcss/node
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_tailwindcss_node_4.2.1__node_modules__tailwindcss_node/LICENSE
+
+@tailwindcss/oxide-linux-arm64-gnu@4.2.1
+Declared license: MIT
+Installation: node_modules/@tailwindcss/oxide-linux-arm64-gnu
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_tailwindcss_oxide-linux-arm64-gnu_4.2.1__node_modules__tailwindcss_oxide-linux-arm64-gnu/LICENSE
+
+@tailwindcss/oxide@4.2.1
+Declared license: MIT
+Installation: node_modules/@tailwindcss/oxide
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_tailwindcss_oxide_4.2.1__node_modules__tailwindcss_oxide/LICENSE
+
+@tailwindcss/typography@0.5.19
+Declared license: MIT
+Installation: node_modules/@tailwindcss/typography
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_tailwindcss_typography_0.5.19__node_modules__tailwindcss_typography/LICENSE
+
+@tailwindcss/vite@4.2.1
+Declared license: MIT
+Installation: node_modules/@tailwindcss/vite
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_tailwindcss_vite_4.2.1__node_modules__tailwindcss_vite/LICENSE
+
+@types/babel__core@7.20.5
+Declared license: MIT
+Installation: node_modules/@types/babel__core
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_babel__core_7.20.5__node_modules__types_babel__core/LICENSE
+
+@types/babel__generator@7.27.0
+Declared license: MIT
+Installation: node_modules/@types/babel__generator
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_babel__generator_7.27.0__node_modules__types_babel__generator/LICENSE
+
+@types/babel__template@7.4.4
+Declared license: MIT
+Installation: node_modules/@types/babel__template
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_babel__template_7.4.4__node_modules__types_babel__template/LICENSE
+
+@types/babel__traverse@7.28.0
+Declared license: MIT
+Installation: node_modules/@types/babel__traverse
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_babel__traverse_7.28.0__node_modules__types_babel__traverse/LICENSE
+
+@types/culori@4.0.1
+Declared license: MIT
+Installation: node_modules/@types/culori
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_culori_4.0.1__node_modules__types_culori/LICENSE
+
+@types/debug@4.1.13
+Declared license: MIT
+Installation: node_modules/@types/debug
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_debug_4.1.13__node_modules__types_debug/LICENSE
+
+@types/dom-mediacapture-transform@0.1.12
+Declared license: MIT
+Installation: node_modules/@types/dom-mediacapture-transform
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_dom-mediacapture-transform_0.1.12__node_modules__types_dom-mediacapture-transform/LICENSE
+
+@types/dom-webcodecs@0.1.13
+Declared license: MIT
+Installation: node_modules/@types/dom-webcodecs
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_dom-webcodecs_0.1.13__node_modules__types_dom-webcodecs/LICENSE
+
+@types/estree-jsx@1.0.5
+Declared license: MIT
+Installation: node_modules/@types/estree-jsx
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_estree-jsx_1.0.5__node_modules__types_estree-jsx/LICENSE
+
+@types/estree@1.0.11
+Declared license: MIT
+Installation: node_modules/@types/estree
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_estree_1.0.11__node_modules__types_estree/LICENSE
+
+@types/hast@3.0.5
+Declared license: MIT
+Installation: node_modules/@types/hast
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_hast_3.0.5__node_modules__types_hast/LICENSE
+
+@types/mdast@4.0.4
+Declared license: MIT
+Installation: node_modules/@types/mdast
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_mdast_4.0.4__node_modules__types_mdast/LICENSE
+
+@types/ms@2.1.0
+Declared license: MIT
+Installation: node_modules/@types/ms
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_ms_2.1.0__node_modules__types_ms/LICENSE
+
+@types/node@24.2.1
+Declared license: MIT
+Installation: node_modules/@types/node
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_node_24.2.1__node_modules__types_node/LICENSE
+
+@types/react-dom@19.0.4
+Declared license: MIT
+Installation: node_modules/@types/react-dom
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_react-dom_19.0.4__node_modules__types_react-dom/LICENSE
+
+@types/react@19.0.10
+Declared license: MIT
+Installation: node_modules/@types/react
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_react_19.0.10__node_modules__types_react/LICENSE
+
+@types/unist@2.0.11
+Declared license: MIT
+Installation: node_modules/parse-entities/node_modules/@types/unist
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_unist_2.0.11__node_modules_parse-entities_node_modules__types_unist/LICENSE
+
+@types/unist@3.0.3
+Declared license: MIT
+Installation: node_modules/@types/unist
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_unist_3.0.3__node_modules__types_unist/LICENSE
+
+@types/use-sync-external-store@0.0.6
+Declared license: MIT
+Installation: node_modules/@types/use-sync-external-store
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_types_use-sync-external-store_0.0.6__node_modules__types_use-sync-external-store/LICENSE
+
+@ungap/structured-clone@1.4.0
+Declared license: ISC
+Installation: node_modules/@ungap/structured-clone
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_ungap_structured-clone_1.4.0__node_modules__ungap_structured-clone/LICENSE
+
+@vitejs/plugin-react@5.0.4
+Declared license: MIT
+Installation: node_modules/@vitejs/plugin-react
+Distribution evidence: Installed only; not established as shipped
+License files: packages/_vitejs_plugin-react_5.0.4__node_modules__vitejs_plugin-react/LICENSE
+
+aria-hidden@1.2.6
+Declared license: MIT
+Installation: node_modules/aria-hidden
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/aria-hidden_1.2.6__node_modules_aria-hidden/LICENSE
+
+bail@2.0.2
+Declared license: MIT
+Installation: node_modules/bail
+Distribution evidence: Installed only; not established as shipped
+License files: packages/bail_2.0.2__node_modules_bail/license
+
+baseline-browser-mapping@2.11.41
+Declared license: Apache-2.0
+Installation: node_modules/baseline-browser-mapping
+Distribution evidence: Installed only; not established as shipped
+License files: packages/baseline-browser-mapping_2.11.41__node_modules_baseline-browser-mapping/LICENSE.txt
+
+boolean@3.2.0
+Declared license: MIT
+Installation: node_modules/boolean
+Distribution evidence: Installed only; not established as shipped
+License files: packages/boolean_3.2.0__node_modules_boolean/LICENSE.txt, packages/boolean_3.2.0__node_modules_boolean/licenseCheck.json
+
+browserslist@4.29.6
+Declared license: MIT
+Installation: node_modules/browserslist
+Distribution evidence: Installed only; not established as shipped
+License files: packages/browserslist_4.29.6__node_modules_browserslist/LICENSE
+
+caniuse-lite@1.0.30001829
+Declared license: CC-BY-4.0
+Installation: node_modules/caniuse-lite
+Distribution evidence: Installed only; not established as shipped
+License files: packages/caniuse-lite_1.0.30001829__node_modules_caniuse-lite/LICENSE
+
+ccount@2.0.1
+Declared license: MIT
+Installation: node_modules/ccount
+Distribution evidence: Installed only; not established as shipped
+License files: packages/ccount_2.0.1__node_modules_ccount/license
+
+character-entities-html4@2.1.0
+Declared license: MIT
+Installation: node_modules/character-entities-html4
+Distribution evidence: Installed only; not established as shipped
+License files: packages/character-entities-html4_2.1.0__node_modules_character-entities-html4/license
+
+character-entities-legacy@3.0.0
+Declared license: MIT
+Installation: node_modules/character-entities-legacy
+Distribution evidence: Installed only; not established as shipped
+License files: packages/character-entities-legacy_3.0.0__node_modules_character-entities-legacy/license
+
+character-entities@2.0.2
+Declared license: MIT
+Installation: node_modules/character-entities
+Distribution evidence: Installed only; not established as shipped
+License files: packages/character-entities_2.0.2__node_modules_character-entities/license
+
+character-reference-invalid@2.0.1
+Declared license: MIT
+Installation: node_modules/character-reference-invalid
+Distribution evidence: Installed only; not established as shipped
+License files: packages/character-reference-invalid_2.0.1__node_modules_character-reference-invalid/license
+
+chownr@3.0.0
+Declared license: BlueOak-1.0.0
+Installation: node_modules/chownr
+Distribution evidence: Installed only; not established as shipped
+License files: packages/chownr_3.0.0__node_modules_chownr/LICENSE.md
+
+class-variance-authority@0.7.1
+Declared license: Apache-2.0
+Installation: node_modules/class-variance-authority
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/class-variance-authority_0.7.1__node_modules_class-variance-authority/LICENSE
+
+clsx@2.1.1
+Declared license: MIT
+Installation: node_modules/clsx
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/clsx_2.1.1__node_modules_clsx/license
+
+cmdk@1.1.1
+Declared license: MIT
+Installation: node_modules/cmdk
+Distribution evidence: Installed only; not established as shipped
+License files: packages/cmdk_1.1.1__node_modules_cmdk/LICENSE.md
+
+comma-separated-tokens@2.0.3
+Declared license: MIT
+Installation: node_modules/comma-separated-tokens
+Distribution evidence: Installed only; not established as shipped
+License files: packages/comma-separated-tokens_2.0.3__node_modules_comma-separated-tokens/license
+
+convert-source-map@2.0.0
+Declared license: MIT
+Installation: node_modules/convert-source-map
+Distribution evidence: Installed only; not established as shipped
+License files: packages/convert-source-map_2.0.0__node_modules_convert-source-map/LICENSE
+
+css-box-model@1.2.1
+Declared license: MIT
+Installation: node_modules/css-box-model
+Distribution evidence: Installed only; not established as shipped
+License files: packages/css-box-model_1.2.1__node_modules_css-box-model/LICENSE
+
+cssesc@3.0.0
+Declared license: MIT
+Installation: node_modules/cssesc
+Distribution evidence: Installed only; not established as shipped
+License files: packages/cssesc_3.0.0__node_modules_cssesc/LICENSE-MIT.txt
+
+csstype@3.2.4
+Declared license: MIT
+Installation: node_modules/csstype
+Distribution evidence: Installed only; not established as shipped
+License files: packages/csstype_3.2.4__node_modules_csstype/LICENSE
+
+culori@4.0.2
+Declared license: MIT
+Installation: node_modules/culori
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/culori_4.0.2__node_modules_culori/LICENSE, packages/culori_4.0.2__node_modules_culori/src/okhsl/LICENSE
+
+debug@4.4.3
+Declared license: MIT
+Installation: node_modules/debug
+Distribution evidence: Installed only; not established as shipped
+License files: packages/debug_4.4.3__node_modules_debug/LICENSE
+
+decode-named-character-reference@1.3.0
+Declared license: MIT
+Installation: node_modules/decode-named-character-reference
+Distribution evidence: Installed only; not established as shipped
+License files: packages/decode-named-character-reference_1.3.0__node_modules_decode-named-character-reference/license
+
+define-data-property@1.1.4
+Declared license: MIT
+Installation: node_modules/define-data-property
+Distribution evidence: Installed only; not established as shipped
+License files: packages/define-data-property_1.1.4__node_modules_define-data-property/LICENSE
+
+define-properties@1.2.1
+Declared license: MIT
+Installation: node_modules/define-properties
+Distribution evidence: Installed only; not established as shipped
+License files: packages/define-properties_1.2.1__node_modules_define-properties/LICENSE
+
+dequal@2.0.3
+Declared license: MIT
+Installation: node_modules/dequal
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/dequal_2.0.3__node_modules_dequal/license
+
+detect-libc@2.1.2
+Declared license: Apache-2.0
+Installation: node_modules/detect-libc
+Distribution evidence: Installed only; not established as shipped
+License files: packages/detect-libc_2.1.2__node_modules_detect-libc/LICENSE
+
+detect-node-es@1.1.0
+Declared license: MIT
+Installation: node_modules/detect-node-es
+Distribution evidence: Installed only; not established as shipped
+License files: packages/detect-node-es_1.1.0__node_modules_detect-node-es/LICENSE
+
+detect-node@2.1.0
+Declared license: MIT
+Installation: node_modules/detect-node
+Distribution evidence: Installed only; not established as shipped
+License files: packages/detect-node_2.1.0__node_modules_detect-node/LICENSE
+
+devlop@1.1.0
+Declared license: MIT
+Installation: node_modules/devlop
+Distribution evidence: Installed only; not established as shipped
+License files: packages/devlop_1.1.0__node_modules_devlop/license
+
+electron-to-chromium@1.5.497
+Declared license: ISC
+Installation: node_modules/electron-to-chromium
+Distribution evidence: Installed only; not established as shipped
+License files: packages/electron-to-chromium_1.5.497__node_modules_electron-to-chromium/LICENSE
+
+embla-carousel-react@8.5.1
+Declared license: MIT
+Installation: node_modules/embla-carousel-react
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+embla-carousel-reactive-utils@8.5.1
+Declared license: MIT
+Installation: node_modules/embla-carousel-reactive-utils
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+embla-carousel@8.5.1
+Declared license: MIT
+Installation: node_modules/embla-carousel
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+enhanced-resolve@5.27.1
+Declared license: MIT
+Installation: node_modules/enhanced-resolve
+Distribution evidence: Installed only; not established as shipped
+License files: packages/enhanced-resolve_5.27.1__node_modules_enhanced-resolve/LICENSE
+
+es-define-property@1.0.1
+Declared license: MIT
+Installation: node_modules/es-define-property
+Distribution evidence: Installed only; not established as shipped
+License files: packages/es-define-property_1.0.1__node_modules_es-define-property/LICENSE
+
+es-errors@1.3.0
+Declared license: MIT
+Installation: node_modules/es-errors
+Distribution evidence: Installed only; not established as shipped
+License files: packages/es-errors_1.3.0__node_modules_es-errors/LICENSE
+
+es6-error@4.1.1
+Declared license: MIT
+Installation: node_modules/es6-error
+Distribution evidence: Installed only; not established as shipped
+License files: packages/es6-error_4.1.1__node_modules_es6-error/LICENSE.md
+
+esbuild@0.28.1
+Declared license: MIT
+Installation: node_modules/esbuild
+Distribution evidence: Installed only; not established as shipped
+License files: packages/esbuild_0.28.1__node_modules_esbuild/LICENSE.md
+
+escalade@3.2.0
+Declared license: MIT
+Installation: node_modules/escalade
+Distribution evidence: Installed only; not established as shipped
+License files: packages/escalade_3.2.0__node_modules_escalade/license
+
+escape-string-regexp@4.0.0
+Declared license: MIT
+Installation: node_modules/escape-string-regexp
+Distribution evidence: Installed only; not established as shipped
+License files: packages/escape-string-regexp_4.0.0__node_modules_escape-string-regexp/license
+
+estree-util-is-identifier-name@3.0.0
+Declared license: MIT
+Installation: node_modules/estree-util-is-identifier-name
+Distribution evidence: Installed only; not established as shipped
+License files: packages/estree-util-is-identifier-name_3.0.0__node_modules_estree-util-is-identifier-name/license
+
+eventemitter3@5.0.1
+Declared license: MIT
+Installation: node_modules/eventemitter3
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/eventemitter3_5.0.1__node_modules_eventemitter3/LICENSE
+
+extend@3.0.2
+Declared license: MIT
+Installation: node_modules/extend
+Distribution evidence: Installed only; not established as shipped
+License files: packages/extend_3.0.2__node_modules_extend/LICENSE
+
+fdir@6.5.0
+Declared license: MIT
+Installation: node_modules/fdir
+Distribution evidence: Installed only; not established as shipped
+License files: packages/fdir_6.5.0__node_modules_fdir/LICENSE
+
+fflate@0.8.3
+Declared license: MIT
+Installation: node_modules/fflate
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/fflate_0.8.3__node_modules_fflate/LICENSE
+
+flatbuffers@25.9.23
+Declared license: Apache-2.0
+Installation: node_modules/flatbuffers
+Distribution evidence: Installed only; not established as shipped
+License files: packages/flatbuffers_25.9.23__node_modules_flatbuffers/LICENSE
+
+framer-motion@12.43.0
+Declared license: MIT
+Installation: node_modules/framer-motion
+Distribution evidence: Installed only; not established as shipped
+License files: packages/framer-motion_12.43.0__node_modules_framer-motion/LICENSE.md
+
+gensync@1.0.0-beta.2
+Declared license: MIT
+Installation: node_modules/gensync
+Distribution evidence: Installed only; not established as shipped
+License files: packages/gensync_1.0.0-beta.2__node_modules_gensync/LICENSE
+
+get-nonce@1.0.1
+Declared license: MIT
+Installation: node_modules/get-nonce
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/get-nonce_1.0.1__node_modules_get-nonce/LICENSE
+
+global-agent@3.0.0
+Declared license: BSD-3-Clause
+Installation: node_modules/global-agent
+Distribution evidence: Installed only; not established as shipped
+License files: packages/global-agent_3.0.0__node_modules_global-agent/LICENSE
+
+globalthis@1.0.4
+Declared license: MIT
+Installation: node_modules/globalthis
+Distribution evidence: Installed only; not established as shipped
+License files: packages/globalthis_1.0.4__node_modules_globalthis/LICENSE
+
+gopd@1.2.0
+Declared license: MIT
+Installation: node_modules/gopd
+Distribution evidence: Installed only; not established as shipped
+License files: packages/gopd_1.2.0__node_modules_gopd/LICENSE
+
+graceful-fs@4.2.12
+Declared license: BlueOak-1.0.0
+Installation: node_modules/graceful-fs
+Distribution evidence: Installed only; not established as shipped
+License files: packages/graceful-fs_4.2.12__node_modules_graceful-fs/LICENSE.md
+
+guid-typescript@1.0.9
+Declared license: ISC
+Installation: node_modules/guid-typescript
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+has-property-descriptors@1.0.2
+Declared license: MIT
+Installation: node_modules/has-property-descriptors
+Distribution evidence: Installed only; not established as shipped
+License files: packages/has-property-descriptors_1.0.2__node_modules_has-property-descriptors/LICENSE
+
+hast-util-sanitize@5.0.2
+Declared license: MIT
+Installation: node_modules/hast-util-sanitize
+Distribution evidence: Installed only; not established as shipped
+License files: packages/hast-util-sanitize_5.0.2__node_modules_hast-util-sanitize/license
+
+hast-util-to-jsx-runtime@2.3.7
+Declared license: MIT
+Installation: node_modules/hast-util-to-jsx-runtime
+Distribution evidence: Installed only; not established as shipped
+License files: packages/hast-util-to-jsx-runtime_2.3.7__node_modules_hast-util-to-jsx-runtime/license
+
+hast-util-whitespace@3.0.0
+Declared license: MIT
+Installation: node_modules/hast-util-whitespace
+Distribution evidence: Installed only; not established as shipped
+License files: packages/hast-util-whitespace_3.0.0__node_modules_hast-util-whitespace/license
+
+html-url-attributes@3.0.1
+Declared license: MIT
+Installation: node_modules/html-url-attributes
+Distribution evidence: Installed only; not established as shipped
+License files: packages/html-url-attributes_3.0.1__node_modules_html-url-attributes/license
+
+inline-style-parser@0.2.9
+Declared license: MIT
+Installation: node_modules/inline-style-parser
+Distribution evidence: Installed only; not established as shipped
+License files: packages/inline-style-parser_0.2.9__node_modules_inline-style-parser/LICENSE
+
+input-otp@1.4.1
+Declared license: MIT
+Installation: node_modules/input-otp
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+is-alphabetical@2.0.1
+Declared license: MIT
+Installation: node_modules/is-alphabetical
+Distribution evidence: Installed only; not established as shipped
+License files: packages/is-alphabetical_2.0.1__node_modules_is-alphabetical/license
+
+is-alphanumerical@2.0.1
+Declared license: MIT
+Installation: node_modules/is-alphanumerical
+Distribution evidence: Installed only; not established as shipped
+License files: packages/is-alphanumerical_2.0.1__node_modules_is-alphanumerical/license
+
+is-decimal@2.0.1
+Declared license: MIT
+Installation: node_modules/is-decimal
+Distribution evidence: Installed only; not established as shipped
+License files: packages/is-decimal_2.0.1__node_modules_is-decimal/license
+
+is-hexadecimal@2.0.1
+Declared license: MIT
+Installation: node_modules/is-hexadecimal
+Distribution evidence: Installed only; not established as shipped
+License files: packages/is-hexadecimal_2.0.1__node_modules_is-hexadecimal/license
+
+is-plain-obj@4.1.0
+Declared license: MIT
+Installation: node_modules/is-plain-obj
+Distribution evidence: Installed only; not established as shipped
+License files: packages/is-plain-obj_4.1.0__node_modules_is-plain-obj/license
+
+jiti@2.7.0
+Declared license: MIT
+Installation: node_modules/jiti
+Distribution evidence: Installed only; not established as shipped
+License files: packages/jiti_2.7.0__node_modules_jiti/LICENSE
+
+js-tokens@4.0.0
+Declared license: MIT
+Installation: node_modules/js-tokens
+Distribution evidence: Installed only; not established as shipped
+License files: packages/js-tokens_4.0.0__node_modules_js-tokens/LICENSE
+
+jsesc@3.1.0
+Declared license: MIT
+Installation: node_modules/jsesc
+Distribution evidence: Installed only; not established as shipped
+License files: packages/jsesc_3.1.0__node_modules_jsesc/LICENSE-MIT.txt
+
+json-stringify-safe@5.0.1
+Declared license: ISC
+Installation: node_modules/json-stringify-safe
+Distribution evidence: Installed only; not established as shipped
+License files: packages/json-stringify-safe_5.0.1__node_modules_json-stringify-safe/LICENSE
+
+json5@2.2.3
+Declared license: MIT
+Installation: node_modules/json5
+Distribution evidence: Installed only; not established as shipped
+License files: packages/json5_2.2.3__node_modules_json5/LICENSE.md
+
+lightningcss-linux-arm64-gnu@1.31.1
+Declared license: MPL-2.0
+Installation: node_modules/lightningcss-linux-arm64-gnu
+Distribution evidence: Installed only; not established as shipped
+License files: packages/lightningcss-linux-arm64-gnu_1.31.1__node_modules_lightningcss-linux-arm64-gnu/LICENSE
+
+lightningcss@1.31.1
+Declared license: MPL-2.0
+Installation: node_modules/lightningcss
+Distribution evidence: Installed only; not established as shipped
+License files: packages/lightningcss_1.31.1__node_modules_lightningcss/LICENSE
+
+long@5.3.2
+Declared license: Apache-2.0
+Installation: node_modules/long
+Distribution evidence: Installed only; not established as shipped
+License files: packages/long_5.3.2__node_modules_long/LICENSE
+
+longest-streak@3.1.0
+Declared license: MIT
+Installation: node_modules/longest-streak
+Distribution evidence: Installed only; not established as shipped
+License files: packages/longest-streak_3.1.0__node_modules_longest-streak/license
+
+lru-cache@5.1.1
+Declared license: ISC
+Installation: node_modules/lru-cache
+Distribution evidence: Installed only; not established as shipped
+License files: packages/lru-cache_5.1.1__node_modules_lru-cache/LICENSE
+
+lucide-react@0.562.0
+Declared license: ISC
+Installation: node_modules/lucide-react
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/lucide-react_0.562.0__node_modules_lucide-react/LICENSE
+
+magic-string@0.30.21
+Declared license: MIT
+Installation: node_modules/magic-string
+Distribution evidence: Installed only; not established as shipped
+License files: packages/magic-string_0.30.21__node_modules_magic-string/LICENSE
+
+matcher@3.0.0
+Declared license: MIT
+Installation: node_modules/matcher
+Distribution evidence: Installed only; not established as shipped
+License files: packages/matcher_3.0.0__node_modules_matcher/license
+
+mdast-util-from-markdown@2.1.0
+Declared license: MIT
+Installation: node_modules/mdast-util-from-markdown
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-from-markdown_2.1.0__node_modules_mdast-util-from-markdown/license
+
+mdast-util-mdx-expression@2.0.1
+Declared license: MIT
+Installation: node_modules/mdast-util-mdx-expression
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-mdx-expression_2.0.1__node_modules_mdast-util-mdx-expression/license
+
+mdast-util-mdx-jsx@3.2.2
+Declared license: MIT
+Installation: node_modules/mdast-util-mdx-jsx
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-mdx-jsx_3.2.2__node_modules_mdast-util-mdx-jsx/license
+
+mdast-util-mdxjs-esm@2.0.1
+Declared license: MIT
+Installation: node_modules/mdast-util-mdxjs-esm
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-mdxjs-esm_2.0.1__node_modules_mdast-util-mdxjs-esm/license
+
+mdast-util-phrasing@4.1.0
+Declared license: MIT
+Installation: node_modules/mdast-util-phrasing
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-phrasing_4.1.0__node_modules_mdast-util-phrasing/license
+
+mdast-util-to-hast@13.2.2
+Declared license: MIT
+Installation: node_modules/mdast-util-to-hast
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-to-hast_13.2.2__node_modules_mdast-util-to-hast/license
+
+mdast-util-to-markdown@2.2.5
+Declared license: MIT
+Installation: node_modules/mdast-util-to-markdown
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-to-markdown_2.2.5__node_modules_mdast-util-to-markdown/license
+
+mdast-util-to-string@4.0.0
+Declared license: MIT
+Installation: node_modules/mdast-util-to-string
+Distribution evidence: Installed only; not established as shipped
+License files: packages/mdast-util-to-string_4.0.0__node_modules_mdast-util-to-string/license
+
+mediabunny@1.66.5
+Declared license: MPL-2.0
+Installation: node_modules/mediabunny
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/mediabunny_1.66.5__node_modules_mediabunny/LICENSE
+
+micromark-core-commonmark@2.0.4
+Declared license: MIT
+Installation: node_modules/micromark-core-commonmark
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-core-commonmark_2.0.4__node_modules_micromark-core-commonmark/license
+
+micromark-factory-destination@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-factory-destination
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-factory-destination_2.0.1__node_modules_micromark-factory-destination/license
+
+micromark-factory-label@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-factory-label
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-factory-label_2.0.1__node_modules_micromark-factory-label/license
+
+micromark-factory-space@2.1.0
+Declared license: MIT
+Installation: node_modules/micromark-factory-space
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-factory-space_2.1.0__node_modules_micromark-factory-space/license
+
+micromark-factory-title@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-factory-title
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-factory-title_2.0.1__node_modules_micromark-factory-title/license
+
+micromark-factory-whitespace@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-factory-whitespace
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-factory-whitespace_2.0.1__node_modules_micromark-factory-whitespace/license
+
+micromark-util-character@2.1.1
+Declared license: MIT
+Installation: node_modules/micromark-util-character
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-character_2.1.1__node_modules_micromark-util-character/license
+
+micromark-util-chunked@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-chunked
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-chunked_2.0.1__node_modules_micromark-util-chunked/license
+
+micromark-util-classify-character@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-classify-character
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-classify-character_2.0.1__node_modules_micromark-util-classify-character/license
+
+micromark-util-combine-extensions@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-combine-extensions
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-combine-extensions_2.0.1__node_modules_micromark-util-combine-extensions/license
+
+micromark-util-decode-numeric-character-reference@2.0.2
+Declared license: MIT
+Installation: node_modules/micromark-util-decode-numeric-character-reference
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-decode-numeric-character-reference_2.0.2__node_modules_micromark-util-decode-numeric-character-reference/license
+
+micromark-util-decode-string@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-decode-string
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-decode-string_2.0.1__node_modules_micromark-util-decode-string/license
+
+micromark-util-edit-map@1.0.0
+Declared license: MIT
+Installation: node_modules/micromark-util-edit-map
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-edit-map_1.0.0__node_modules_micromark-util-edit-map/license
+
+micromark-util-encode@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-encode
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-encode_2.0.1__node_modules_micromark-util-encode/license
+
+micromark-util-html-tag-name@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-html-tag-name
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-html-tag-name_2.0.1__node_modules_micromark-util-html-tag-name/license
+
+micromark-util-normalize-identifier@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-normalize-identifier
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-normalize-identifier_2.0.1__node_modules_micromark-util-normalize-identifier/license
+
+micromark-util-resolve-all@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-resolve-all
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-resolve-all_2.0.1__node_modules_micromark-util-resolve-all/license
+
+micromark-util-sanitize-uri@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-sanitize-uri
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-sanitize-uri_2.0.1__node_modules_micromark-util-sanitize-uri/license
+
+micromark-util-subtokenize@2.1.0
+Declared license: MIT
+Installation: node_modules/micromark-util-subtokenize
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-subtokenize_2.1.0__node_modules_micromark-util-subtokenize/license
+
+micromark-util-symbol@2.0.1
+Declared license: MIT
+Installation: node_modules/micromark-util-symbol
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-symbol_2.0.1__node_modules_micromark-util-symbol/license
+
+micromark-util-types@2.0.3
+Declared license: MIT
+Installation: node_modules/micromark-util-types
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark-util-types_2.0.3__node_modules_micromark-util-types/license
+
+micromark@4.0.3
+Declared license: MIT
+Installation: node_modules/micromark
+Distribution evidence: Installed only; not established as shipped
+License files: packages/micromark_4.0.3__node_modules_micromark/license
+
+minipass@7.1.3
+Declared license: BlueOak-1.0.0
+Installation: node_modules/minipass
+Distribution evidence: Installed only; not established as shipped
+License files: packages/minipass_7.1.3__node_modules_minipass/LICENSE.md
+
+minizlib@3.1.0
+Declared license: MIT
+Installation: node_modules/minizlib
+Distribution evidence: Installed only; not established as shipped
+License files: packages/minizlib_3.1.0__node_modules_minizlib/LICENSE
+
+motion-dom@12.43.0
+Declared license: MIT
+Installation: node_modules/motion-dom
+Distribution evidence: Installed only; not established as shipped
+License files: packages/motion-dom_12.43.0__node_modules_motion-dom/LICENSE.md
+
+motion-utils@12.39.0
+Declared license: MIT
+Installation: node_modules/motion-utils
+Distribution evidence: Installed only; not established as shipped
+License files: packages/motion-utils_12.39.0__node_modules_motion-utils/LICENSE.md
+
+motion@12.18.1
+Declared license: MIT
+Installation: node_modules/motion
+Distribution evidence: Installed only; not established as shipped
+License files: packages/motion_12.18.1__node_modules_motion/LICENSE.md
+
+ms@2.1.3
+Declared license: MIT
+Installation: node_modules/ms
+Distribution evidence: Installed only; not established as shipped
+License files: packages/ms_2.1.3__node_modules_ms/license.md
+
+nanoid@3.3.20
+Declared license: MIT
+Installation: node_modules/postcss/node_modules/nanoid
+Distribution evidence: Installed only; not established as shipped
+License files: packages/nanoid_3.3.20__node_modules_postcss_node_modules_nanoid/LICENSE
+
+nanoid@5.1.16
+Declared license: MIT
+Installation: node_modules/nanoid
+Distribution evidence: Installed only; not established as shipped
+License files: packages/nanoid_5.1.16__node_modules_nanoid/LICENSE
+
+next-themes@0.4.4
+Declared license: MIT
+Installation: node_modules/next-themes
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/next-themes_0.4.4__node_modules_next-themes/license.md
+
+node-releases@2.0.67
+Declared license: MIT
+Installation: node_modules/node-releases
+Distribution evidence: Installed only; not established as shipped
+License files: packages/node-releases_2.0.67__node_modules_node-releases/LICENSE
+
+object-keys@1.1.1
+Declared license: MIT
+Installation: node_modules/object-keys
+Distribution evidence: Installed only; not established as shipped
+License files: packages/object-keys_1.1.1__node_modules_object-keys/LICENSE
+
+onnxruntime-common@1.21.0
+Declared license: MIT
+Installation: node_modules/onnxruntime-common
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: upstream/onnxruntime-LICENSE.txt
+
+onnxruntime-common@1.22.0-dev.20250409-89f8206ba4
+Declared license: MIT
+Installation: node_modules/onnxruntime-web/node_modules/onnxruntime-common
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: upstream/onnxruntime-LICENSE.txt
+
+onnxruntime-node@1.21.0
+Declared license: MIT
+Installation: node_modules/onnxruntime-node
+Distribution evidence: Installed only; not established as shipped
+License files: No separate license text in installed package
+
+onnxruntime-web@1.22.0-dev.20250409-89f8206ba4
+Declared license: MIT
+Installation: node_modules/onnxruntime-web
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: upstream/onnxruntime-LICENSE.txt
+
+opencut-wasm@0.2.10
+Declared license: MIT
+Installation: node_modules/opencut-wasm
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: upstream/opencut-wasm-MIT.txt
+
+parse-entities@4.0.2
+Declared license: MIT
+Installation: node_modules/parse-entities
+Distribution evidence: Installed only; not established as shipped
+License files: packages/parse-entities_4.0.2__node_modules_parse-entities/license
+
+picocolors@1.1.1
+Declared license: ISC
+Installation: node_modules/picocolors
+Distribution evidence: Installed only; not established as shipped
+License files: packages/picocolors_1.1.1__node_modules_picocolors/LICENSE
+
+picomatch@4.0.7
+Declared license: MIT
+Installation: node_modules/picomatch
+Distribution evidence: Installed only; not established as shipped
+License files: packages/picomatch_4.0.7__node_modules_picomatch/LICENSE
+
+platform@1.3.6
+Declared license: MIT
+Installation: node_modules/platform
+Distribution evidence: Installed only; not established as shipped
+License files: packages/platform_1.3.6__node_modules_platform/LICENSE
+
+playwright-core@1.56.1
+Declared license: Apache-2.0
+Installation: node_modules/playwright-core
+Distribution evidence: Installed only; not established as shipped
+License files: packages/playwright-core_1.56.1__node_modules_playwright-core/LICENSE, packages/playwright-core_1.56.1__node_modules_playwright-core/NOTICE, packages/playwright-core_1.56.1__node_modules_playwright-core/ThirdPartyNotices.txt, packages/playwright-core_1.56.1__node_modules_playwright-core/lib/third_party/pixelmatch.js
+
+playwright@1.56.1
+Declared license: Apache-2.0
+Installation: node_modules/playwright
+Distribution evidence: Installed only; not established as shipped
+License files: packages/playwright_1.56.1__node_modules_playwright/LICENSE, packages/playwright_1.56.1__node_modules_playwright/NOTICE, packages/playwright_1.56.1__node_modules_playwright/ThirdPartyNotices.txt, packages/playwright_1.56.1__node_modules_playwright/lib/third_party/pirates.js, packages/playwright_1.56.1__node_modules_playwright/lib/third_party/tsconfig-loader.js
+
+postcss-selector-parser@6.1.5
+Declared license: MIT
+Installation: node_modules/postcss-selector-parser
+Distribution evidence: Installed only; not established as shipped
+License files: packages/postcss-selector-parser_6.1.5__node_modules_postcss-selector-parser/LICENSE-MIT
+
+postcss@8.5.34
+Declared license: MIT
+Installation: node_modules/postcss
+Distribution evidence: Installed only; not established as shipped
+License files: packages/postcss_8.5.34__node_modules_postcss/LICENSE
+
+prettier@3.8.3
+Declared license: MIT
+Installation: node_modules/prettier
+Distribution evidence: Installed only; not established as shipped
+License files: packages/prettier_3.8.3__node_modules_prettier/LICENSE, packages/prettier_3.8.3__node_modules_prettier/THIRD-PARTY-NOTICES.md
+
+property-information@7.2.0
+Declared license: MIT
+Installation: node_modules/property-information
+Distribution evidence: Installed only; not established as shipped
+License files: packages/property-information_7.2.0__node_modules_property-information/license
+
+protobufjs@7.6.6
+Declared license: BSD-3-Clause
+Installation: node_modules/protobufjs
+Distribution evidence: Installed only; not established as shipped
+License files: packages/protobufjs_7.6.6__node_modules_protobufjs/LICENSE, packages/protobufjs_7.6.6__node_modules_protobufjs/google/LICENSE
+
+radix-ui@1.4.3
+Declared license: MIT
+Installation: node_modules/radix-ui
+Distribution evidence: Installed only; not established as shipped
+License files: packages/radix-ui_1.4.3__node_modules_radix-ui/LICENSE
+
+raf-schd@4.0.3
+Declared license: MIT
+Installation: node_modules/raf-schd
+Distribution evidence: Installed only; not established as shipped
+License files: packages/raf-schd_4.0.3__node_modules_raf-schd/LICENSE
+
+react-dom@19.0.0
+Declared license: MIT
+Installation: node_modules/react-dom
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/react-dom_19.0.0__node_modules_react-dom/LICENSE
+
+react-hook-form@7.54.0
+Declared license: MIT
+Installation: node_modules/react-hook-form
+Distribution evidence: Installed only; not established as shipped
+License files: packages/react-hook-form_7.54.0__node_modules_react-hook-form/LICENSE
+
+react-icons@5.4.0
+Declared license: MIT
+Installation: node_modules/react-icons
+Distribution evidence: Installed only; not established as shipped
+License files: packages/react-icons_5.4.0__node_modules_react-icons/LICENSE
+
+react-markdown@10.1.0
+Declared license: MIT
+Installation: node_modules/react-markdown
+Distribution evidence: Installed only; not established as shipped
+License files: packages/react-markdown_10.1.0__node_modules_react-markdown/license
+
+react-redux@9.3.1
+Declared license: MIT
+Installation: node_modules/react-redux
+Distribution evidence: Installed only; not established as shipped
+License files: packages/react-redux_9.3.1__node_modules_react-redux/LICENSE.md
+
+react-refresh@0.17.0
+Declared license: MIT
+Installation: node_modules/react-refresh
+Distribution evidence: Installed only; not established as shipped
+License files: packages/react-refresh_0.17.0__node_modules_react-refresh/LICENSE
+
+react-remove-scroll-bar@2.3.8
+Declared license: MIT
+Installation: node_modules/react-remove-scroll-bar
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/react-remove-scroll-bar_2.3.8__node_modules_react-remove-scroll-bar/VENDOR-LICENSE.txt
+Fallback provenance: The tarball declares MIT and author Anton Korzunov but omits the full text. Preserve the installed same-author MIT notice and package metadata. Source: node_modules/react-remove-scroll/LICENSE
+
+react-remove-scroll@2.7.2
+Declared license: MIT
+Installation: node_modules/react-remove-scroll
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/react-remove-scroll_2.7.2__node_modules_react-remove-scroll/LICENSE
+
+react-resizable-panels@2.1.7
+Declared license: MIT
+Installation: node_modules/react-resizable-panels
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: upstream/react-resizable-panels-MIT.txt
+
+react-style-singleton@2.2.3
+Declared license: MIT
+Installation: node_modules/react-style-singleton
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/react-style-singleton_2.2.3__node_modules_react-style-singleton/LICENSE
+
+react-window@2.2.7
+Declared license: MIT
+Installation: node_modules/react-window
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/react-window_2.2.7__node_modules_react-window/LICENSE.md
+
+react@19.0.0
+Declared license: MIT
+Installation: node_modules/react
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/react_19.0.0__node_modules_react/LICENSE
+
+redux@5.0.1
+Declared license: MIT
+Installation: node_modules/redux
+Distribution evidence: Installed only; not established as shipped
+License files: packages/redux_5.0.1__node_modules_redux/LICENSE.md
+
+rehype-sanitize@6.0.0
+Declared license: MIT
+Installation: node_modules/rehype-sanitize
+Distribution evidence: Installed only; not established as shipped
+License files: packages/rehype-sanitize_6.0.0__node_modules_rehype-sanitize/license
+
+remark-parse@11.0.0
+Declared license: MIT
+Installation: node_modules/remark-parse
+Distribution evidence: Installed only; not established as shipped
+License files: packages/remark-parse_11.0.0__node_modules_remark-parse/license
+
+remark-rehype@11.1.2
+Declared license: MIT
+Installation: node_modules/remark-rehype
+Distribution evidence: Installed only; not established as shipped
+License files: packages/remark-rehype_11.1.2__node_modules_remark-rehype/license
+
+roarr@2.15.4
+Declared license: BSD-3-Clause
+Installation: node_modules/roarr
+Distribution evidence: Installed only; not established as shipped
+License files: packages/roarr_2.15.4__node_modules_roarr/LICENSE
+
+rollup@4.69.2
+Declared license: MIT
+Installation: node_modules/rollup
+Distribution evidence: Installed only; not established as shipped
+License files: packages/rollup_4.69.2__node_modules_rollup/LICENSE.md
+
+scheduler@0.25.0
+Declared license: MIT
+Installation: node_modules/scheduler
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/scheduler_0.25.0__node_modules_scheduler/LICENSE
+
+semver-compare@1.0.0
+Declared license: MIT
+Installation: node_modules/semver-compare
+Distribution evidence: Installed only; not established as shipped
+License files: packages/semver-compare_1.0.0__node_modules_semver-compare/LICENSE
+
+semver@6.3.2
+Declared license: ISC
+Installation: node_modules/semver
+Distribution evidence: Installed only; not established as shipped
+License files: packages/semver_6.3.2__node_modules_semver/LICENSE
+
+semver@7.8.6
+Declared license: ISC
+Installation: node_modules/global-agent/node_modules/semver
+Distribution evidence: Installed only; not established as shipped
+License files: packages/semver_7.8.6__node_modules_global-agent_node_modules_semver/LICENSE
+
+semver@7.8.6
+Declared license: ISC
+Installation: node_modules/sharp/node_modules/semver
+Distribution evidence: Installed only; not established as shipped
+License files: packages/semver_7.8.6__node_modules_sharp_node_modules_semver/LICENSE
+
+serialize-error@7.0.1
+Declared license: MIT
+Installation: node_modules/serialize-error
+Distribution evidence: Installed only; not established as shipped
+License files: packages/serialize-error_7.0.1__node_modules_serialize-error/license
+
+sharp@0.34.5
+Declared license: Apache-2.0
+Installation: node_modules/sharp
+Distribution evidence: Installed only; not established as shipped
+License files: packages/sharp_0.34.5__node_modules_sharp/LICENSE
+
+sonner@1.7.1
+Declared license: MIT
+Installation: node_modules/sonner
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/sonner_1.7.1__node_modules_sonner/LICENSE.md
+
+soundtouchjs@0.3.0
+Declared license: LGPL-2.1
+Installation: node_modules/soundtouchjs
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/soundtouchjs_0.3.0__node_modules_soundtouchjs/LICENSE
+
+source-map-js@1.3.0
+Declared license: BSD-3-Clause
+Installation: node_modules/source-map-js
+Distribution evidence: Installed only; not established as shipped
+License files: packages/source-map-js_1.3.0__node_modules_source-map-js/LICENSE
+
+space-separated-tokens@2.0.2
+Declared license: MIT
+Installation: node_modules/space-separated-tokens
+Distribution evidence: Installed only; not established as shipped
+License files: packages/space-separated-tokens_2.0.2__node_modules_space-separated-tokens/license
+
+sprintf-js@1.1.3
+Declared license: BSD-3-Clause
+Installation: node_modules/sprintf-js
+Distribution evidence: Installed only; not established as shipped
+License files: packages/sprintf-js_1.1.3__node_modules_sprintf-js/LICENSE
+
+stringify-entities@4.0.5
+Declared license: MIT
+Installation: node_modules/stringify-entities
+Distribution evidence: Installed only; not established as shipped
+License files: packages/stringify-entities_4.0.5__node_modules_stringify-entities/license
+
+style-to-object@2.0.2
+Declared license: MIT
+Installation: node_modules/style-to-object
+Distribution evidence: Installed only; not established as shipped
+License files: packages/style-to-object_2.0.2__node_modules_style-to-object/LICENSE
+
+tailwind-merge@3.5.0
+Declared license: MIT
+Installation: node_modules/tailwind-merge
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/tailwind-merge_3.5.0__node_modules_tailwind-merge/LICENSE.md
+
+tailwindcss-animate@1.0.7
+Declared license: MIT
+Installation: node_modules/tailwindcss-animate
+Distribution evidence: Installed only; not established as shipped
+License files: packages/tailwindcss-animate_1.0.7__node_modules_tailwindcss-animate/LICENSE
+
+tailwindcss@4.2.1
+Declared license: MIT
+Installation: node_modules/tailwindcss
+Distribution evidence: Installed only; not established as shipped
+License files: packages/tailwindcss_4.2.1__node_modules_tailwindcss/LICENSE
+
+tapable@2.3.4
+Declared license: MIT
+Installation: node_modules/tapable
+Distribution evidence: Installed only; not established as shipped
+License files: packages/tapable_2.3.4__node_modules_tapable/LICENSE
+
+tar@7.5.24
+Declared license: BlueOak-1.0.0
+Installation: node_modules/tar
+Distribution evidence: Installed only; not established as shipped
+License files: packages/tar_7.5.24__node_modules_tar/LICENSE.md
+
+tiny-invariant@1.3.3
+Declared license: MIT
+Installation: node_modules/tiny-invariant
+Distribution evidence: Installed only; not established as shipped
+License files: packages/tiny-invariant_1.3.3__node_modules_tiny-invariant/LICENSE
+
+tinyglobby@0.2.17
+Declared license: MIT
+Installation: node_modules/tinyglobby
+Distribution evidence: Installed only; not established as shipped
+License files: packages/tinyglobby_0.2.17__node_modules_tinyglobby/LICENSE
+
+trim-lines@3.0.1
+Declared license: MIT
+Installation: node_modules/trim-lines
+Distribution evidence: Installed only; not established as shipped
+License files: packages/trim-lines_3.0.1__node_modules_trim-lines/license
+
+trough@2.2.0
+Declared license: MIT
+Installation: node_modules/trough
+Distribution evidence: Installed only; not established as shipped
+License files: packages/trough_2.2.0__node_modules_trough/license
+
+tslib@2.9.1
+Declared license: 0BSD
+Installation: node_modules/tslib
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/tslib_2.9.1__node_modules_tslib/CopyrightNotice.txt, packages/tslib_2.9.1__node_modules_tslib/LICENSE.txt
+
+type-fest@0.13.1
+Declared license: (MIT OR CC0-1.0)
+Installation: node_modules/type-fest
+Distribution evidence: Installed only; not established as shipped
+License files: packages/type-fest_0.13.1__node_modules_type-fest/license
+
+typescript@5.9.3
+Declared license: Apache-2.0
+Installation: node_modules/typescript
+Distribution evidence: Installed only; not established as shipped
+License files: packages/typescript_5.9.3__node_modules_typescript/LICENSE.txt, packages/typescript_5.9.3__node_modules_typescript/ThirdPartyNoticeText.txt
+
+undici-types@7.10.0
+Declared license: MIT
+Installation: node_modules/undici-types
+Distribution evidence: Installed only; not established as shipped
+License files: packages/undici-types_7.10.0__node_modules_undici-types/LICENSE
+
+unified@11.0.5
+Declared license: MIT
+Installation: node_modules/unified
+Distribution evidence: Installed only; not established as shipped
+License files: packages/unified_11.0.5__node_modules_unified/license
+
+unist-util-is@6.0.1
+Declared license: MIT
+Installation: node_modules/unist-util-is
+Distribution evidence: Installed only; not established as shipped
+License files: packages/unist-util-is_6.0.1__node_modules_unist-util-is/license
+
+unist-util-position@5.0.0
+Declared license: MIT
+Installation: node_modules/unist-util-position
+Distribution evidence: Installed only; not established as shipped
+License files: packages/unist-util-position_5.0.0__node_modules_unist-util-position/license
+
+unist-util-stringify-position@4.0.0
+Declared license: MIT
+Installation: node_modules/unist-util-stringify-position
+Distribution evidence: Installed only; not established as shipped
+License files: packages/unist-util-stringify-position_4.0.0__node_modules_unist-util-stringify-position/license
+
+unist-util-visit-parents@6.1.0
+Declared license: MIT
+Installation: node_modules/unist-util-visit-parents
+Distribution evidence: Installed only; not established as shipped
+License files: packages/unist-util-visit-parents_6.1.0__node_modules_unist-util-visit-parents/license
+
+unist-util-visit@5.2.0
+Declared license: MIT
+Installation: node_modules/unist-util-visit
+Distribution evidence: Installed only; not established as shipped
+License files: packages/unist-util-visit_5.2.0__node_modules_unist-util-visit/license
+
+update-browserslist-db@1.4.0
+Declared license: MIT
+Installation: node_modules/update-browserslist-db
+Distribution evidence: Installed only; not established as shipped
+License files: packages/update-browserslist-db_1.4.0__node_modules_update-browserslist-db/LICENSE
+
+use-callback-ref@1.3.3
+Declared license: MIT
+Installation: node_modules/use-callback-ref
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/use-callback-ref_1.3.3__node_modules_use-callback-ref/LICENSE
+
+use-deep-compare-effect@1.8.1
+Declared license: MIT
+Installation: node_modules/use-deep-compare-effect
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/use-deep-compare-effect_1.8.1__node_modules_use-deep-compare-effect/LICENSE
+
+use-sidecar@1.1.3
+Declared license: MIT
+Installation: node_modules/use-sidecar
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/use-sidecar_1.1.3__node_modules_use-sidecar/LICENSE
+
+use-sync-external-store@1.7.0
+Declared license: MIT
+Installation: node_modules/use-sync-external-store
+Distribution evidence: Installed only; not established as shipped
+License files: packages/use-sync-external-store_1.7.0__node_modules_use-sync-external-store/LICENSE
+
+util-deprecate@1.0.2
+Declared license: MIT
+Installation: node_modules/util-deprecate
+Distribution evidence: Installed only; not established as shipped
+License files: packages/util-deprecate_1.0.2__node_modules_util-deprecate/LICENSE
+
+uuid@10.0.0
+Declared license: MIT
+Installation: node_modules/uuid
+Distribution evidence: Installed only; not established as shipped
+License files: packages/uuid_10.0.0__node_modules_uuid/LICENSE.md
+
+vfile-message@4.0.4
+Declared license: MIT
+Installation: node_modules/vfile-message
+Distribution evidence: Installed only; not established as shipped
+License files: packages/vfile-message_4.0.4__node_modules_vfile-message/license
+
+vfile@6.0.3
+Declared license: MIT
+Installation: node_modules/vfile
+Distribution evidence: Installed only; not established as shipped
+License files: packages/vfile_6.0.3__node_modules_vfile/license
+
+vite-plugin-top-level-await@1.6.0
+Declared license: MIT
+Installation: node_modules/vite-plugin-top-level-await
+Distribution evidence: Installed only; not established as shipped
+License files: packages/vite-plugin-top-level-await_1.6.0__node_modules_vite-plugin-top-level-await/LICENSE
+
+vite-plugin-wasm@3.5.0
+Declared license: MIT
+Installation: node_modules/vite-plugin-wasm
+Distribution evidence: Installed only; not established as shipped
+License files: packages/vite-plugin-wasm_3.5.0__node_modules_vite-plugin-wasm/LICENSE
+
+vite@7.3.8
+Declared license: MIT
+Installation: node_modules/vite
+Distribution evidence: Installed only; not established as shipped
+License files: packages/vite_7.3.8__node_modules_vite/LICENSE.md
+
+wavesurfer.js@7.9.8
+Declared license: BSD-3-Clause
+Installation: node_modules/wavesurfer.js
+Distribution evidence: Installed only; not established as shipped
+License files: packages/wavesurfer.js_7.9.8__node_modules_wavesurfer.js/LICENSE
+
+yallist@3.1.1
+Declared license: ISC
+Installation: node_modules/yallist
+Distribution evidence: Installed only; not established as shipped
+License files: packages/yallist_3.1.1__node_modules_yallist/LICENSE
+
+yallist@5.0.0
+Declared license: BlueOak-1.0.0
+Installation: node_modules/tar/node_modules/yallist
+Distribution evidence: Installed only; not established as shipped
+License files: packages/yallist_5.0.0__node_modules_tar_node_modules_yallist/LICENSE.md
+
+zod@4.6.7
+Declared license: MIT
+Installation: node_modules/zod
+Distribution evidence: Installed only; not established as shipped
+License files: packages/zod_4.6.7__node_modules_zod/LICENSE
+
+zustand@5.0.2
+Declared license: MIT
+Installation: node_modules/zustand
+Distribution evidence: Referenced by existing dist sourcemaps
+License files: packages/zustand_5.0.2__node_modules_zustand/LICENSE
+
+zwitch@2.0.4
+Declared license: MIT
+Installation: node_modules/zwitch
+Distribution evidence: Installed only; not established as shipped
+License files: packages/zwitch_2.0.4__node_modules_zwitch/license
+
+RUST/WASM SOURCE CLOSURE
+allocator-api2@0.2.21: MIT OR Apache-2.0. Archive: sources/rust/allocator-api2-0.2.21.crate. Notices: rust/allocator-api2_0.2.21/LICENSE-APACHE, rust/allocator-api2_0.2.21/LICENSE-MIT
+android_system_properties@0.1.5: MIT/Apache-2.0. Archive: sources/rust/android_system_properties-0.1.5.crate. Notices: rust/android_system_properties_0.1.5/LICENSE-APACHE, rust/android_system_properties_0.1.5/LICENSE-MIT
+arrayvec@0.7.6: MIT OR Apache-2.0. Archive: sources/rust/arrayvec-0.7.6.crate. Notices: rust/arrayvec_0.7.6/LICENSE-APACHE, rust/arrayvec_0.7.6/LICENSE-MIT
+ash@0.38.0+1.3.281: MIT OR Apache-2.0. Archive: sources/rust/ash-0.38.0+1.3.281.crate. Notices: rust/ash_0.38.0_1.3.281/LICENSE-APACHE, rust/ash_0.38.0_1.3.281/LICENSE-MIT
+autocfg@1.5.0: Apache-2.0 OR MIT. Archive: sources/rust/autocfg-1.5.0.crate. Notices: rust/autocfg_1.5.0/LICENSE-APACHE, rust/autocfg_1.5.0/LICENSE-MIT
+bit-set@0.9.1: Apache-2.0 OR MIT. Archive: sources/rust/bit-set-0.9.1.crate. Notices: rust/bit-set_0.9.1/LICENSE-APACHE, rust/bit-set_0.9.1/LICENSE-MIT
+bit-vec@0.9.1: Apache-2.0 OR MIT. Archive: sources/rust/bit-vec-0.9.1.crate. Notices: rust/bit-vec_0.9.1/LICENSE-APACHE, rust/bit-vec_0.9.1/LICENSE-MIT
+bitflags@2.11.0: MIT OR Apache-2.0. Archive: sources/rust/bitflags-2.11.0.crate. Notices: rust/bitflags_2.11.0/LICENSE-APACHE, rust/bitflags_2.11.0/LICENSE-MIT
+block2@0.6.2: MIT. Archive: sources/rust/block2-0.6.2.crate. Notices: See complete source archive
+bumpalo@3.20.2: MIT OR Apache-2.0. Archive: sources/rust/bumpalo-3.20.2.crate. Notices: rust/bumpalo_3.20.2/LICENSE-APACHE, rust/bumpalo_3.20.2/LICENSE-MIT
+bytemuck_derive@1.10.2: Zlib OR Apache-2.0 OR MIT. Archive: sources/rust/bytemuck_derive-1.10.2.crate. Notices: rust/bytemuck_derive_1.10.2/LICENSE-APACHE, rust/bytemuck_derive_1.10.2/LICENSE-MIT, rust/bytemuck_derive_1.10.2/LICENSE-ZLIB
+bytemuck@1.25.0: Zlib OR Apache-2.0 OR MIT. Archive: sources/rust/bytemuck-1.25.0.crate. Notices: rust/bytemuck_1.25.0/LICENSE-APACHE, rust/bytemuck_1.25.0/LICENSE-MIT, rust/bytemuck_1.25.0/LICENSE-ZLIB
+cfg_aliases@0.2.1: MIT. Archive: sources/rust/cfg_aliases-0.2.1.crate. Notices: rust/cfg_aliases_0.2.1/LICENSE, rust/cfg_aliases_0.2.1/NOTICES.md
+cfg-if@1.0.4: MIT OR Apache-2.0. Archive: sources/rust/cfg-if-1.0.4.crate. Notices: rust/cfg-if_1.0.4/LICENSE-APACHE, rust/cfg-if_1.0.4/LICENSE-MIT
+codespan-reporting@0.13.1: Apache-2.0. Archive: sources/rust/codespan-reporting-0.13.1.crate. Notices: rust/codespan-reporting_0.13.1/LICENSE
+console_error_panic_hook@0.1.7: Apache-2.0/MIT. Archive: sources/rust/console_error_panic_hook-0.1.7.crate. Notices: rust/console_error_panic_hook_0.1.7/LICENSE-APACHE, rust/console_error_panic_hook_0.1.7/LICENSE-MIT
+crunchy@0.2.4: MIT. Archive: sources/rust/crunchy-0.2.4.crate. Notices: rust/crunchy_0.2.4/LICENSE
+dispatch2@0.3.1: Zlib OR Apache-2.0 OR MIT. Archive: sources/rust/dispatch2-0.3.1.crate. Notices: See complete source archive
+dlib@0.5.3: MIT. Archive: sources/rust/dlib-0.5.3.crate. Notices: rust/dlib_0.5.3/LICENSE.txt
+document-features@0.2.12: MIT OR Apache-2.0. Archive: sources/rust/document-features-0.2.12.crate. Notices: rust/document-features_0.2.12/LICENSE-APACHE, rust/document-features_0.2.12/LICENSE-MIT
+equivalent@1.0.2: Apache-2.0 OR MIT. Archive: sources/rust/equivalent-1.0.2.crate. Notices: rust/equivalent_1.0.2/LICENSE-APACHE, rust/equivalent_1.0.2/LICENSE-MIT
+erased-serde@0.4.10: MIT OR Apache-2.0. Archive: sources/rust/erased-serde-0.4.10.crate. Notices: rust/erased-serde_0.4.10/LICENSE-APACHE, rust/erased-serde_0.4.10/LICENSE-MIT
+foldhash@0.1.5: Zlib. Archive: sources/rust/foldhash-0.1.5.crate. Notices: rust/foldhash_0.1.5/LICENSE
+foldhash@0.2.0: Zlib. Archive: sources/rust/foldhash-0.2.0.crate. Notices: rust/foldhash_0.2.0/LICENSE
+futures-channel@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/futures-channel-0.3.32.crate. Notices: rust/futures-channel_0.3.32/LICENSE-APACHE, rust/futures-channel_0.3.32/LICENSE-MIT
+futures-core@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/futures-core-0.3.32.crate. Notices: rust/futures-core_0.3.32/LICENSE-APACHE, rust/futures-core_0.3.32/LICENSE-MIT
+futures-io@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/futures-io-0.3.32.crate. Notices: rust/futures-io_0.3.32/LICENSE-APACHE, rust/futures-io_0.3.32/LICENSE-MIT
+futures-macro@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/futures-macro-0.3.32.crate. Notices: rust/futures-macro_0.3.32/LICENSE-APACHE, rust/futures-macro_0.3.32/LICENSE-MIT
+futures-sink@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/futures-sink-0.3.32.crate. Notices: rust/futures-sink_0.3.32/LICENSE-APACHE, rust/futures-sink_0.3.32/LICENSE-MIT
+futures-task@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/futures-task-0.3.32.crate. Notices: rust/futures-task_0.3.32/LICENSE-APACHE, rust/futures-task_0.3.32/LICENSE-MIT
+futures-util@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/futures-util-0.3.32.crate. Notices: rust/futures-util_0.3.32/LICENSE-APACHE, rust/futures-util_0.3.32/LICENSE-MIT
+gl_generator@0.14.0: Apache-2.0. Archive: sources/rust/gl_generator-0.14.0.crate. Notices: See complete source archive
+gloo-utils@0.2.0: MIT OR Apache-2.0. Archive: sources/rust/gloo-utils-0.2.0.crate. Notices: See complete source archive
+glow@0.17.0: MIT OR Apache-2.0 OR Zlib. Archive: sources/rust/glow-0.17.0.crate. Notices: rust/glow_0.17.0/LICENSE-APACHE, rust/glow_0.17.0/LICENSE-MIT, rust/glow_0.17.0/LICENSE-ZLIB
+glutin_wgl_sys@0.6.1: Apache-2.0. Archive: sources/rust/glutin_wgl_sys-0.6.1.crate. Notices: rust/glutin_wgl_sys_0.6.1/LICENSE
+gpu-allocator@0.28.0: MIT OR Apache-2.0. Archive: sources/rust/gpu-allocator-0.28.0.crate. Notices: rust/gpu-allocator_0.28.0/LICENSE-APACHE, rust/gpu-allocator_0.28.0/LICENSE-MIT
+gpu-descriptor-types@0.2.0: MIT OR Apache-2.0. Archive: sources/rust/gpu-descriptor-types-0.2.0.crate. Notices: See complete source archive
+gpu-descriptor@0.3.2: MIT OR Apache-2.0. Archive: sources/rust/gpu-descriptor-0.3.2.crate. Notices: See complete source archive
+half@2.7.1: MIT OR Apache-2.0. Archive: sources/rust/half-2.7.1.crate. Notices: rust/half_2.7.1/LICENSE-APACHE, rust/half_2.7.1/LICENSE-MIT
+hashbrown@0.15.5: MIT OR Apache-2.0. Archive: sources/rust/hashbrown-0.15.5.crate. Notices: rust/hashbrown_0.15.5/LICENSE-APACHE, rust/hashbrown_0.15.5/LICENSE-MIT
+hashbrown@0.16.1: MIT OR Apache-2.0. Archive: sources/rust/hashbrown-0.16.1.crate. Notices: rust/hashbrown_0.16.1/LICENSE-APACHE, rust/hashbrown_0.16.1/LICENSE-MIT
+hexf-parse@0.2.1: CC0-1.0. Archive: sources/rust/hexf-parse-0.2.1.crate. Notices: See complete source archive
+indexmap@2.13.0: Apache-2.0 OR MIT. Archive: sources/rust/indexmap-2.13.0.crate. Notices: rust/indexmap_2.13.0/LICENSE-APACHE, rust/indexmap_2.13.0/LICENSE-MIT
+itoa@1.0.18: MIT OR Apache-2.0. Archive: sources/rust/itoa-1.0.18.crate. Notices: rust/itoa_1.0.18/LICENSE-APACHE, rust/itoa_1.0.18/LICENSE-MIT
+jni-sys-macros@0.4.1: MIT OR Apache-2.0. Archive: sources/rust/jni-sys-macros-0.4.1.crate. Notices: See complete source archive
+jni-sys@0.3.1: MIT OR Apache-2.0. Archive: sources/rust/jni-sys-0.3.1.crate. Notices: rust/jni-sys_0.3.1/LICENSE-APACHE, rust/jni-sys_0.3.1/LICENSE-MIT
+jni-sys@0.4.1: MIT OR Apache-2.0. Archive: sources/rust/jni-sys-0.4.1.crate. Notices: rust/jni-sys_0.4.1/LICENSE-APACHE, rust/jni-sys_0.4.1/LICENSE-MIT
+js-sys@0.3.93: MIT OR Apache-2.0. Archive: sources/rust/js-sys-0.3.93.crate. Notices: rust/js-sys_0.3.93/LICENSE-APACHE, rust/js-sys_0.3.93/LICENSE-MIT
+khronos_api@3.1.0: Apache-2.0. Archive: sources/rust/khronos_api-3.1.0.crate. Notices: See complete source archive
+khronos-egl@6.0.0: MIT/Apache-2.0. Archive: sources/rust/khronos-egl-6.0.0.crate. Notices: rust/khronos-egl_6.0.0/LICENSE-APACHE, rust/khronos-egl_6.0.0/LICENSE-MIT
+libc@0.2.183: MIT OR Apache-2.0. Archive: sources/rust/libc-0.2.183.crate. Notices: rust/libc_0.2.183/LICENSE-APACHE, rust/libc_0.2.183/LICENSE-MIT
+libloading@0.8.9: ISC. Archive: sources/rust/libloading-0.8.9.crate. Notices: rust/libloading_0.8.9/LICENSE
+libm@0.2.16: MIT. Archive: sources/rust/libm-0.2.16.crate. Notices: rust/libm_0.2.16/LICENSE.txt
+litrs@1.0.0: MIT OR Apache-2.0. Archive: sources/rust/litrs-1.0.0.crate. Notices: rust/litrs_1.0.0/LICENSE-APACHE, rust/litrs_1.0.0/LICENSE-MIT
+lock_api@0.4.14: MIT OR Apache-2.0. Archive: sources/rust/lock_api-0.4.14.crate. Notices: rust/lock_api_0.4.14/LICENSE-APACHE, rust/lock_api_0.4.14/LICENSE-MIT
+log@0.4.29: MIT OR Apache-2.0. Archive: sources/rust/log-0.4.29.crate. Notices: rust/log_0.4.29/LICENSE-APACHE, rust/log_0.4.29/LICENSE-MIT
+memchr@2.8.0: Unlicense OR MIT. Archive: sources/rust/memchr-2.8.0.crate. Notices: rust/memchr_2.8.0/COPYING, rust/memchr_2.8.0/LICENSE-MIT
+naga@29.0.1: MIT OR Apache-2.0. Archive: sources/rust/naga-29.0.1.crate. Notices: rust/naga_29.0.1/LICENSE.APACHE, rust/naga_29.0.1/LICENSE.MIT
+ndk-sys@0.6.0+11769913: MIT OR Apache-2.0. Archive: sources/rust/ndk-sys-0.6.0+11769913.crate. Notices: See complete source archive
+num-traits@0.2.19: MIT OR Apache-2.0. Archive: sources/rust/num-traits-0.2.19.crate. Notices: rust/num-traits_0.2.19/LICENSE-APACHE, rust/num-traits_0.2.19/LICENSE-MIT
+objc2-core-foundation@0.3.2: Zlib OR Apache-2.0 OR MIT. Archive: sources/rust/objc2-core-foundation-0.3.2.crate. Notices: See complete source archive
+objc2-encode@4.1.0: MIT. Archive: sources/rust/objc2-encode-4.1.0.crate. Notices: See complete source archive
+objc2-foundation@0.3.2: MIT. Archive: sources/rust/objc2-foundation-0.3.2.crate. Notices: rust/objc2-foundation_0.3.2/src/copying.rs, rust/objc2-foundation_0.3.2/src/tests/copying.rs
+objc2-metal@0.3.2: Zlib OR Apache-2.0 OR MIT. Archive: sources/rust/objc2-metal-0.3.2.crate. Notices: See complete source archive
+objc2-quartz-core@0.3.2: Zlib OR Apache-2.0 OR MIT. Archive: sources/rust/objc2-quartz-core-0.3.2.crate. Notices: See complete source archive
+objc2@0.6.4: MIT. Archive: sources/rust/objc2-0.6.4.crate. Notices: See complete source archive
+once_cell@1.21.4: MIT OR Apache-2.0. Archive: sources/rust/once_cell-1.21.4.crate. Notices: rust/once_cell_1.21.4/LICENSE-APACHE, rust/once_cell_1.21.4/LICENSE-MIT
+ordered-float@5.3.0: MIT. Archive: sources/rust/ordered-float-5.3.0.crate. Notices: rust/ordered-float_5.3.0/LICENSE-MIT
+parking_lot_core@0.9.12: MIT OR Apache-2.0. Archive: sources/rust/parking_lot_core-0.9.12.crate. Notices: rust/parking_lot_core_0.9.12/LICENSE-APACHE, rust/parking_lot_core_0.9.12/LICENSE-MIT
+parking_lot@0.12.5: MIT OR Apache-2.0. Archive: sources/rust/parking_lot-0.12.5.crate. Notices: rust/parking_lot_0.12.5/LICENSE-APACHE, rust/parking_lot_0.12.5/LICENSE-MIT
+pin-project-lite@0.2.17: Apache-2.0 OR MIT. Archive: sources/rust/pin-project-lite-0.2.17.crate. Notices: rust/pin-project-lite_0.2.17/LICENSE-APACHE, rust/pin-project-lite_0.2.17/LICENSE-MIT
+pkg-config@0.3.32: MIT OR Apache-2.0. Archive: sources/rust/pkg-config-0.3.32.crate. Notices: rust/pkg-config_0.3.32/LICENSE-APACHE, rust/pkg-config_0.3.32/LICENSE-MIT
+portable-atomic-util@0.2.6: Apache-2.0 OR MIT. Archive: sources/rust/portable-atomic-util-0.2.6.crate. Notices: rust/portable-atomic-util_0.2.6/LICENSE-APACHE, rust/portable-atomic-util_0.2.6/LICENSE-MIT
+portable-atomic@1.13.1: Apache-2.0 OR MIT. Archive: sources/rust/portable-atomic-1.13.1.crate. Notices: rust/portable-atomic_1.13.1/LICENSE-APACHE, rust/portable-atomic_1.13.1/LICENSE-MIT
+presser@0.3.1: MIT OR Apache-2.0. Archive: sources/rust/presser-0.3.1.crate. Notices: rust/presser_0.3.1/LICENSE-APACHE, rust/presser_0.3.1/LICENSE-MIT
+proc-macro2@1.0.106: MIT OR Apache-2.0. Archive: sources/rust/proc-macro2-1.0.106.crate. Notices: rust/proc-macro2_1.0.106/LICENSE-APACHE, rust/proc-macro2_1.0.106/LICENSE-MIT
+profiling-procmacros@1.0.17: MIT OR Apache-2.0. Archive: sources/rust/profiling-procmacros-1.0.17.crate. Notices: See complete source archive
+profiling@1.0.17: MIT OR Apache-2.0. Archive: sources/rust/profiling-1.0.17.crate. Notices: See complete source archive
+quote@1.0.45: MIT OR Apache-2.0. Archive: sources/rust/quote-1.0.45.crate. Notices: rust/quote_1.0.45/LICENSE-APACHE, rust/quote_1.0.45/LICENSE-MIT
+range-alloc@0.1.5: MIT OR Apache-2.0. Archive: sources/rust/range-alloc-0.1.5.crate. Notices: rust/range-alloc_0.1.5/LICENSE.APACHE, rust/range-alloc_0.1.5/LICENSE.MIT
+raw-window-handle@0.6.2: MIT OR Apache-2.0 OR Zlib. Archive: sources/rust/raw-window-handle-0.6.2.crate. Notices: rust/raw-window-handle_0.6.2/LICENSE-APACHE.md, rust/raw-window-handle_0.6.2/LICENSE-MIT.md, rust/raw-window-handle_0.6.2/LICENSE-ZLIB.md
+raw-window-metal@1.1.0: MIT OR Apache-2.0. Archive: sources/rust/raw-window-metal-1.1.0.crate. Notices: rust/raw-window-metal_1.1.0/LICENSE-APACHE, rust/raw-window-metal_1.1.0/LICENSE-MIT
+redox_syscall@0.5.18: MIT. Archive: sources/rust/redox_syscall-0.5.18.crate. Notices: rust/redox_syscall_0.5.18/LICENSE
+renderdoc-sys@1.1.0: MIT OR Apache-2.0. Archive: sources/rust/renderdoc-sys-1.1.0.crate. Notices: rust/renderdoc-sys_1.1.0/LICENSE-APACHE, rust/renderdoc-sys_1.1.0/LICENSE-MIT
+rustc-hash@1.1.0: Apache-2.0/MIT. Archive: sources/rust/rustc-hash-1.1.0.crate. Notices: rust/rustc-hash_1.1.0/LICENSE-APACHE, rust/rustc-hash_1.1.0/LICENSE-MIT
+rustversion@1.0.22: MIT OR Apache-2.0. Archive: sources/rust/rustversion-1.0.22.crate. Notices: rust/rustversion_1.0.22/LICENSE-APACHE, rust/rustversion_1.0.22/LICENSE-MIT
+ryu@1.0.23: Apache-2.0 OR BSL-1.0. Archive: sources/rust/ryu-1.0.23.crate. Notices: rust/ryu_1.0.23/LICENSE-APACHE, rust/ryu_1.0.23/LICENSE-BOOST
+scopeguard@1.2.0: MIT OR Apache-2.0. Archive: sources/rust/scopeguard-1.2.0.crate. Notices: rust/scopeguard_1.2.0/LICENSE-APACHE, rust/scopeguard_1.2.0/LICENSE-MIT
+serde_core@1.0.228: MIT OR Apache-2.0. Archive: sources/rust/serde_core-1.0.228.crate. Notices: rust/serde_core_1.0.228/LICENSE-APACHE, rust/serde_core_1.0.228/LICENSE-MIT
+serde_derive_internals@0.29.1: MIT OR Apache-2.0. Archive: sources/rust/serde_derive_internals-0.29.1.crate. Notices: rust/serde_derive_internals_0.29.1/LICENSE-APACHE, rust/serde_derive_internals_0.29.1/LICENSE-MIT
+serde_derive@1.0.228: MIT OR Apache-2.0. Archive: sources/rust/serde_derive-1.0.228.crate. Notices: rust/serde_derive_1.0.228/LICENSE-APACHE, rust/serde_derive_1.0.228/LICENSE-MIT
+serde_fmt@1.1.0: Apache-2.0 OR MIT. Archive: sources/rust/serde_fmt-1.1.0.crate. Notices: rust/serde_fmt_1.1.0/LICENSE-APACHE, rust/serde_fmt_1.1.0/LICENSE-MIT
+serde_json@1.0.149: MIT OR Apache-2.0. Archive: sources/rust/serde_json-1.0.149.crate. Notices: rust/serde_json_1.0.149/LICENSE-APACHE, rust/serde_json_1.0.149/LICENSE-MIT
+serde-wasm-bindgen@0.6.5: MIT. Archive: sources/rust/serde-wasm-bindgen-0.6.5.crate. Notices: rust/serde-wasm-bindgen_0.6.5/LICENSE
+serde@1.0.228: MIT OR Apache-2.0. Archive: sources/rust/serde-1.0.228.crate. Notices: rust/serde_1.0.228/LICENSE-APACHE, rust/serde_1.0.228/LICENSE-MIT
+slab@0.4.12: MIT. Archive: sources/rust/slab-0.4.12.crate. Notices: rust/slab_0.4.12/LICENSE
+slotmap@1.1.1: Zlib. Archive: sources/rust/slotmap-1.1.1.crate. Notices: rust/slotmap_1.1.1/LICENSE
+smallvec@1.15.1: MIT OR Apache-2.0. Archive: sources/rust/smallvec-1.15.1.crate. Notices: rust/smallvec_1.15.1/LICENSE-APACHE, rust/smallvec_1.15.1/LICENSE-MIT
+spirv@0.4.0+sdk-1.4.341.0: Apache-2.0. Archive: sources/rust/spirv-0.4.0+sdk-1.4.341.0.crate. Notices: See complete source archive
+static_assertions@1.1.0: MIT OR Apache-2.0. Archive: sources/rust/static_assertions-1.1.0.crate. Notices: rust/static_assertions_1.1.0/LICENSE-APACHE, rust/static_assertions_1.1.0/LICENSE-MIT
+sval_buffer@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval_buffer-2.18.0.crate. Notices: rust/sval_buffer_2.18.0/LICENSE-APACHE, rust/sval_buffer_2.18.0/LICENSE-MIT
+sval_dynamic@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval_dynamic-2.18.0.crate. Notices: rust/sval_dynamic_2.18.0/LICENSE-APACHE, rust/sval_dynamic_2.18.0/LICENSE-MIT
+sval_fmt@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval_fmt-2.18.0.crate. Notices: rust/sval_fmt_2.18.0/LICENSE-APACHE, rust/sval_fmt_2.18.0/LICENSE-MIT
+sval_json@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval_json-2.18.0.crate. Notices: rust/sval_json_2.18.0/LICENSE-APACHE, rust/sval_json_2.18.0/LICENSE-MIT
+sval_nested@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval_nested-2.18.0.crate. Notices: rust/sval_nested_2.18.0/LICENSE-APACHE, rust/sval_nested_2.18.0/LICENSE-MIT
+sval_ref@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval_ref-2.18.0.crate. Notices: rust/sval_ref_2.18.0/LICENSE-APACHE, rust/sval_ref_2.18.0/LICENSE-MIT
+sval_serde@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval_serde-2.18.0.crate. Notices: rust/sval_serde_2.18.0/LICENSE-APACHE, rust/sval_serde_2.18.0/LICENSE-MIT
+sval@2.18.0: Apache-2.0 OR MIT. Archive: sources/rust/sval-2.18.0.crate. Notices: rust/sval_2.18.0/LICENSE-APACHE, rust/sval_2.18.0/LICENSE-MIT
+syn@2.0.117: MIT OR Apache-2.0. Archive: sources/rust/syn-2.0.117.crate. Notices: rust/syn_2.0.117/LICENSE-APACHE, rust/syn_2.0.117/LICENSE-MIT
+termcolor@1.4.1: Unlicense OR MIT. Archive: sources/rust/termcolor-1.4.1.crate. Notices: rust/termcolor_1.4.1/COPYING, rust/termcolor_1.4.1/LICENSE-MIT
+thiserror-impl@2.0.18: MIT OR Apache-2.0. Archive: sources/rust/thiserror-impl-2.0.18.crate. Notices: rust/thiserror-impl_2.0.18/LICENSE-APACHE, rust/thiserror-impl_2.0.18/LICENSE-MIT
+thiserror@2.0.18: MIT OR Apache-2.0. Archive: sources/rust/thiserror-2.0.18.crate. Notices: rust/thiserror_2.0.18/LICENSE-APACHE, rust/thiserror_2.0.18/LICENSE-MIT
+tsify-next-macros@0.5.6: MIT OR Apache-2.0. Archive: sources/rust/tsify-next-macros-0.5.6.crate. Notices: See complete source archive
+tsify-next@0.5.6: MIT OR Apache-2.0. Archive: sources/rust/tsify-next-0.5.6.crate. Notices: rust/tsify-next_0.5.6/LICENSE_APACHE, rust/tsify-next_0.5.6/LICENSE_MIT
+typeid@1.0.3: MIT OR Apache-2.0. Archive: sources/rust/typeid-1.0.3.crate. Notices: rust/typeid_1.0.3/LICENSE-APACHE, rust/typeid_1.0.3/LICENSE-MIT
+unicode-ident@1.0.24: (MIT OR Apache-2.0) AND Unicode-3.0. Archive: sources/rust/unicode-ident-1.0.24.crate. Notices: rust/unicode-ident_1.0.24/LICENSE-APACHE, rust/unicode-ident_1.0.24/LICENSE-MIT, rust/unicode-ident_1.0.24/LICENSE-UNICODE
+unicode-width@0.2.2: MIT OR Apache-2.0. Archive: sources/rust/unicode-width-0.2.2.crate. Notices: rust/unicode-width_0.2.2/COPYRIGHT, rust/unicode-width_0.2.2/LICENSE-APACHE, rust/unicode-width_0.2.2/LICENSE-MIT
+value-bag-serde1@1.12.0: Apache-2.0 OR MIT. Archive: sources/rust/value-bag-serde1-1.12.0.crate. Notices: rust/value-bag-serde1_1.12.0/LICENSE-APACHE, rust/value-bag-serde1_1.12.0/LICENSE-MIT
+value-bag-sval2@1.12.0: Apache-2.0 OR MIT. Archive: sources/rust/value-bag-sval2-1.12.0.crate. Notices: rust/value-bag-sval2_1.12.0/LICENSE-APACHE, rust/value-bag-sval2_1.12.0/LICENSE-MIT
+value-bag@1.12.0: Apache-2.0 OR MIT. Archive: sources/rust/value-bag-1.12.0.crate. Notices: rust/value-bag_1.12.0/LICENSE-APACHE, rust/value-bag_1.12.0/LICENSE-MIT
+version_check@0.9.5: MIT/Apache-2.0. Archive: sources/rust/version_check-0.9.5.crate. Notices: rust/version_check_0.9.5/LICENSE-APACHE, rust/version_check_0.9.5/LICENSE-MIT
+wasm-bindgen-futures@0.4.66: MIT OR Apache-2.0. Archive: sources/rust/wasm-bindgen-futures-0.4.66.crate. Notices: rust/wasm-bindgen-futures_0.4.66/LICENSE-APACHE, rust/wasm-bindgen-futures_0.4.66/LICENSE-MIT
+wasm-bindgen-macro-support@0.2.116: MIT OR Apache-2.0. Archive: sources/rust/wasm-bindgen-macro-support-0.2.116.crate. Notices: rust/wasm-bindgen-macro-support_0.2.116/LICENSE-APACHE, rust/wasm-bindgen-macro-support_0.2.116/LICENSE-MIT
+wasm-bindgen-macro@0.2.116: MIT OR Apache-2.0. Archive: sources/rust/wasm-bindgen-macro-0.2.116.crate. Notices: rust/wasm-bindgen-macro_0.2.116/LICENSE-APACHE, rust/wasm-bindgen-macro_0.2.116/LICENSE-MIT
+wasm-bindgen-shared@0.2.116: MIT OR Apache-2.0. Archive: sources/rust/wasm-bindgen-shared-0.2.116.crate. Notices: rust/wasm-bindgen-shared_0.2.116/LICENSE-APACHE, rust/wasm-bindgen-shared_0.2.116/LICENSE-MIT
+wasm-bindgen@0.2.116: MIT OR Apache-2.0. Archive: sources/rust/wasm-bindgen-0.2.116.crate. Notices: rust/wasm-bindgen_0.2.116/LICENSE-APACHE, rust/wasm-bindgen_0.2.116/LICENSE-MIT
+wayland-sys@0.31.10: MIT. Archive: sources/rust/wayland-sys-0.31.10.crate. Notices: rust/wayland-sys_0.31.10/LICENSE.txt
+web-sys@0.3.93: MIT OR Apache-2.0. Archive: sources/rust/web-sys-0.3.93.crate. Notices: rust/web-sys_0.3.93/LICENSE-APACHE, rust/web-sys_0.3.93/LICENSE-MIT
+wgpu-core-deps-apple@29.0.0: MIT OR Apache-2.0. Archive: sources/rust/wgpu-core-deps-apple-29.0.0.crate. Notices: rust/wgpu-core-deps-apple_29.0.0/LICENSE.APACHE, rust/wgpu-core-deps-apple_29.0.0/LICENSE.MIT
+wgpu-core-deps-emscripten@29.0.0: MIT OR Apache-2.0. Archive: sources/rust/wgpu-core-deps-emscripten-29.0.0.crate. Notices: rust/wgpu-core-deps-emscripten_29.0.0/LICENSE.APACHE, rust/wgpu-core-deps-emscripten_29.0.0/LICENSE.MIT
+wgpu-core-deps-wasm@29.0.0: MIT OR Apache-2.0. Archive: sources/rust/wgpu-core-deps-wasm-29.0.0.crate. Notices: rust/wgpu-core-deps-wasm_29.0.0/LICENSE.APACHE, rust/wgpu-core-deps-wasm_29.0.0/LICENSE.MIT
+wgpu-core-deps-windows-linux-android@29.0.0: MIT OR Apache-2.0. Archive: sources/rust/wgpu-core-deps-windows-linux-android-29.0.0.crate. Notices: rust/wgpu-core-deps-windows-linux-android_29.0.0/LICENSE.APACHE, rust/wgpu-core-deps-windows-linux-android_29.0.0/LICENSE.MIT
+wgpu-core@29.0.1: MIT OR Apache-2.0. Archive: sources/rust/wgpu-core-29.0.1.crate. Notices: rust/wgpu-core_29.0.1/LICENSE.APACHE, rust/wgpu-core_29.0.1/LICENSE.MIT
+wgpu-hal@29.0.1: MIT OR Apache-2.0. Archive: sources/rust/wgpu-hal-29.0.1.crate. Notices: rust/wgpu-hal_29.0.1/LICENSE.APACHE, rust/wgpu-hal_29.0.1/LICENSE.MIT
+wgpu-naga-bridge@29.0.1: MIT OR Apache-2.0. Archive: sources/rust/wgpu-naga-bridge-29.0.1.crate. Notices: rust/wgpu-naga-bridge_29.0.1/LICENSE.APACHE, rust/wgpu-naga-bridge_29.0.1/LICENSE.MIT
+wgpu-types@29.0.1: MIT OR Apache-2.0. Archive: sources/rust/wgpu-types-29.0.1.crate. Notices: rust/wgpu-types_29.0.1/LICENSE.APACHE, rust/wgpu-types_29.0.1/LICENSE.MIT
+wgpu@29.0.1: MIT OR Apache-2.0. Archive: sources/rust/wgpu-29.0.1.crate. Notices: rust/wgpu_29.0.1/LICENSE.APACHE, rust/wgpu_29.0.1/LICENSE.MIT
+winapi-util@0.1.11: Unlicense OR MIT. Archive: sources/rust/winapi-util-0.1.11.crate. Notices: rust/winapi-util_0.1.11/COPYING, rust/winapi-util_0.1.11/LICENSE-MIT
+windows-collections@0.3.2: MIT OR Apache-2.0. Archive: sources/rust/windows-collections-0.3.2.crate. Notices: rust/windows-collections_0.3.2/license-apache-2.0, rust/windows-collections_0.3.2/license-mit
+windows-core@0.62.2: MIT OR Apache-2.0. Archive: sources/rust/windows-core-0.62.2.crate. Notices: rust/windows-core_0.62.2/license-apache-2.0, rust/windows-core_0.62.2/license-mit
+windows-future@0.3.2: MIT OR Apache-2.0. Archive: sources/rust/windows-future-0.3.2.crate. Notices: rust/windows-future_0.3.2/license-apache-2.0, rust/windows-future_0.3.2/license-mit
+windows-implement@0.60.2: MIT OR Apache-2.0. Archive: sources/rust/windows-implement-0.60.2.crate. Notices: rust/windows-implement_0.60.2/license-apache-2.0, rust/windows-implement_0.60.2/license-mit
+windows-interface@0.59.3: MIT OR Apache-2.0. Archive: sources/rust/windows-interface-0.59.3.crate. Notices: rust/windows-interface_0.59.3/license-apache-2.0, rust/windows-interface_0.59.3/license-mit
+windows-link@0.2.1: MIT OR Apache-2.0. Archive: sources/rust/windows-link-0.2.1.crate. Notices: rust/windows-link_0.2.1/license-apache-2.0, rust/windows-link_0.2.1/license-mit
+windows-numerics@0.3.1: MIT OR Apache-2.0. Archive: sources/rust/windows-numerics-0.3.1.crate. Notices: rust/windows-numerics_0.3.1/license-apache-2.0, rust/windows-numerics_0.3.1/license-mit
+windows-result@0.4.1: MIT OR Apache-2.0. Archive: sources/rust/windows-result-0.4.1.crate. Notices: rust/windows-result_0.4.1/license-apache-2.0, rust/windows-result_0.4.1/license-mit
+windows-strings@0.5.1: MIT OR Apache-2.0. Archive: sources/rust/windows-strings-0.5.1.crate. Notices: rust/windows-strings_0.5.1/license-apache-2.0, rust/windows-strings_0.5.1/license-mit
+windows-sys@0.61.2: MIT OR Apache-2.0. Archive: sources/rust/windows-sys-0.61.2.crate. Notices: rust/windows-sys_0.61.2/license-apache-2.0, rust/windows-sys_0.61.2/license-mit, rust/windows-sys_0.61.2/src/Windows/Win32/Security/LicenseProtection/mod.rs
+windows-threading@0.2.1: MIT OR Apache-2.0. Archive: sources/rust/windows-threading-0.2.1.crate. Notices: rust/windows-threading_0.2.1/license-apache-2.0, rust/windows-threading_0.2.1/license-mit
+windows@0.62.2: MIT OR Apache-2.0. Archive: sources/rust/windows-0.62.2.crate. Notices: rust/windows_0.62.2/license-apache-2.0, rust/windows_0.62.2/license-mit, rust/windows_0.62.2/src/Windows/Win32/Security/LicenseProtection/mod.rs
+xml-rs@0.8.28: MIT. Archive: sources/rust/xml-rs-0.8.28.crate. Notices: rust/xml-rs_0.8.28/LICENSE
+zerocopy-derive@0.8.47: BSD-2-Clause OR Apache-2.0 OR MIT. Archive: sources/rust/zerocopy-derive-0.8.47.crate. Notices: rust/zerocopy-derive_0.8.47/LICENSE-APACHE, rust/zerocopy-derive_0.8.47/LICENSE-BSD, rust/zerocopy-derive_0.8.47/LICENSE-MIT
+zerocopy@0.8.47: BSD-2-Clause OR Apache-2.0 OR MIT. Archive: sources/rust/zerocopy-0.8.47.crate. Notices: rust/zerocopy_0.8.47/LICENSE-APACHE, rust/zerocopy_0.8.47/LICENSE-BSD, rust/zerocopy_0.8.47/LICENSE-MIT
+zmij@1.0.21: MIT. Archive: sources/rust/zmij-1.0.21.crate. Notices: rust/zmij_1.0.21/LICENSE-MIT
+
+LIMITATIONS
+The published opencut-wasm binary was not rebuilt. Its Rust compiler, standard-library inputs and feature-pruned dependency closure remain unverified.
+ONNX Runtime upstream license and third-party notices are retrieved through a commit-pinned jsDelivr GitHub mirror because direct GitHub paths returned 404 during this audit.
+The conversion model card identifies openai/whisper-tiny.en but does not pin the original OpenAI weight revision. The included OpenAI MIT license snapshot is attribution, not proof of that missing revision.

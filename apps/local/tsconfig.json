@@ -1,0 +1,30 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"lib": ["DOM", "DOM.Iterable", "ES2023", "WebWorker"],
+		"jsx": "react-jsx",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"skipLibCheck": true,
+		"noEmit": true,
+		"resolveJsonModule": true,
+		"allowImportingTsExtensions": true,
+		"esModuleInterop": true,
+		"types": ["vite/client", "node"],
+		"paths": {
+			"next/navigation": ["./src/navigation.tsx"],
+			"next/link": ["./src/navigation.tsx"],
+			"next/image": ["./src/next-image.tsx"],
+			"@/components/editor/editor-header": ["./src/Header.tsx"],
+			"@/components/editor/panels/assets": ["./src/AssetsPanel.tsx"],
+			"@/components/editor/panels/properties": ["./src/PropertiesPanel.tsx"],
+			"@/fonts/google-fonts": ["./src/fonts.ts"],
+			"@/subtitles/components/assets-view": ["./src/Captions.tsx"],
+			"@/components/editor/onboarding": ["./src/noop.tsx"],
+			"@/changelog/components/changelog-notification": ["./src/noop.tsx"],
+			"@/*": ["../web/src/*"]
+		}
+	},
+	"include": ["src", "vite.config.ts", "../web/src/types"]
+}

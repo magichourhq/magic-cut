@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-02T14:51:10.612Z",
+  "kind": "Synthetic procedural timing fixture, not real phone footage",
+  "ownership": "Entirely generated from FFmpeg testsrc2. No external or customer media. Original procedural output dedicated CC0-1.0.",
+  "purpose": "Detect rounded-frame-period truncation using a 3-second 7fps source. Expected exported video is 21 frames at 7fps and 3 seconds, preserving the editor's 1080×1920 project canvas.",
+  "filename": "examples/owned-sources/phone-synthetic-7fps.mp4",
+  "sha256": "39cc67b3aad64aa131ea10cc686d1db8babfb9ba2c144eece72d8b3e2979cf37",
+  "size": 424639,
+  "generation": {
+    "executable": "ffmpeg",
+    "args": [
+      "-nostdin",
+      "-v",
+      "error",
+      "-f",
+      "lavfi",
+      "-i",
+      "testsrc2=size=720x1280:rate=7:duration=3",
+      "-c:v",
+      "libx264",
+      "-preset",
+      "veryfast",
+      "-crf",
+      "24",
+      "-pix_fmt",
+      "yuv420p",
+      "-an",
+      "-metadata",
+      "title=Owned synthetic 7fps timing fixture",
+      "-movflags",
+      "+faststart",
+      "-threads",
+      "2",
+      "examples/owned-sources/phone-synthetic-7fps.mp4"
+    ]
+  },
+  "verification": {
+    "executable": "ffprobe",
+    "args": [
+      "-v",
+      "error",
+      "-show_streams",
+      "-show_format",
+      "-of",
+      "json",
+      "examples/owned-sources/phone-synthetic-7fps.mp4"
+    ],
+    "video": {
+      "codec": "h264",
+      "width": 720,
+      "height": 1280,
+      "frames": 21,
+      "frameRate": "7/1",
+      "duration": 3
+    }
+  }
+}

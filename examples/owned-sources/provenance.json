@@ -1,0 +1,82 @@
+{
+  "createdAt": "2026-12-02T08:58:34.496Z",
+  "ownership": "Original procedural illustration, narration and synthesized tones created for Magic Cut. No customer media or third-party stock files. Phone edge-case fixtures are synthetic and do not establish real-phone compatibility.",
+  "license": "CC0-1.0 for these example assets",
+  "tools": [
+    "FFmpeg 6.1.1",
+    "eSpeak NG local speech synthesis"
+  ],
+  "narrationDuration": 30,
+  "syntheticFixtures": {
+    "phone-vfr.mp4": "Variable-frame-rate timestamps derived from the original procedural clip.",
+    "phone-rotated.mp4": "Stored 720x1280 pixels with a verified 90-degree display matrix, displayed as 1280x720.",
+    "phone-audio-48k.mp4": "Five-second H.264 clip with locally synthesized 48 kHz AAC audio."
+  },
+  "assets": [
+    {
+      "name": "scene-1.svg",
+      "bytes": 1264,
+      "sha256": "2d49cc4809c6a1ef18a9cd3559da187d698b9aaf6c98ba1cabf822de86311f0b"
+    },
+    {
+      "name": "scene-2.svg",
+      "bytes": 4128,
+      "sha256": "eddbd4a805fbc15f87c05203a53f8d4c4922c13929745c11d09b3c97dfdd8f3d"
+    },
+    {
+      "name": "scene-3.svg",
+      "bytes": 1863,
+      "sha256": "0430243d948d9b20776160ca96284acc216d1721cd2b4c14d50718ada92fd24f"
+    },
+    {
+      "name": "clip-1.mp4",
+      "bytes": 265564,
+      "sha256": "ffcc355a4eda99ac0d4875e682f92c1a0ecf8413af9800dbb157094ffd8ebd60"
+    },
+    {
+      "name": "clip-2.mp4",
+      "bytes": 437731,
+      "sha256": "247d3d0471ee2913a73ecb97e3261dc352cb250ef8aadcba9cc647ea52d19630"
+    },
+    {
+      "name": "clip-3.mp4",
+      "bytes": 277137,
+      "sha256": "cfbe8d8fcecb6ad84b03858f68ced14f268aa3514a442ef4f1dba38fdfc912e9"
+    },
+    {
+      "name": "voiceover.txt",
+      "bytes": 338,
+      "sha256": "50c83ebdeb13cd146b2097928410605b5cef846f3a0c286e62c08fb745d8f77b"
+    },
+    {
+      "name": "voiceover-original.wav",
+      "bytes": 1078496,
+      "sha256": "890e11a645265702758d8a4eddcbc5f0675044b207da058c8474c97b25d3e23c"
+    },
+    {
+      "name": "voiceover.wav",
+      "bytes": 1309534,
+      "sha256": "bf978a59ca43902c1db3782f09321edc5d07b04ebede8eb44561548bda6dc7a7"
+    },
+    {
+      "name": "music.wav",
+      "bytes": 5292078,
+      "sha256": "486ee2c5551a19aacc8f38fdd91b228b240ab14ac146ca6849c8d0c0ae377ceb"
+    },
+    {
+      "name": "phone-vfr.mp4",
+      "bytes": 222862,
+      "sha256": "e0444e8c17c75755858027aad22740e380759e25e6a5e4b37d25eb65e55274ba"
+    },
+    {
+      "name": "phone-rotated.mp4",
+      "bytes": 437731,
+      "sha256": "fc8504871462bcb8a5e6d6ebb6d18b5f2d27d80a8b59d7579198fd5a3517ef1f"
+    },
+    {
+      "name": "phone-audio-48k.mp4",
+      "bytes": 203384,
+      "sha256": "3f5bbd07a1e0c0e70735061cf40fb39ba5fccde280e43c10469bec520080a53f"
+    }
+  ]
+}

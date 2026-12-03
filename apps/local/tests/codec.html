@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>Magic Cut local AAC verification</title>
+	</head>
+	<body>
+		<p>Verifying local AAC encoding.</p>
+		<script type="module">
+			import { initializeCodecs } from "../src/codec.ts";
+			import {
+				Output,
+				Mp4OutputFormat,
+				BufferTarget,
+				AudioBufferSource,
+				Input,
+				BufferSource,
+				ALL_FORMATS,
+				canEncodeAudio,
+			} from "mediabunny";
+
+			window.codecTestResult = (async () => {
+				const native =
+					typeof AudioEncoder !== "undefined"
+						? (
+								await AudioEncoder.isConfigSupported({
+									codec: "mp4a.40.2",
+									sampleRate: 44100,
+									numberOfChannels: 2,
+									bitrate: 192000,
+								})
+							).supported === true
+						: false;
+				await initializeCodecs();
+				await initializeCodecs();
+				const sampleRate = 44100;
+				const buffer = new AudioBuffer({
+					sampleRate,
+					length: sampleRate / 4,
+					numberOfChannels: 2,
+				});
+				for (let channel = 0; channel < 2; channel++) {
+					const samples = buffer.getChannelData(channel);
+					for (let sample = 0; sample < samples.length; sample++) {
+						samples[sample] =
+							0.2 * Math.sin((2 * Math.PI * 440 * sample) / sampleRate);
+					}
+				}
+				const output = new Output({
+					format: new Mp4OutputFormat(),
+					target: new BufferTarget(),
+				});
+				const source = new AudioBufferSource({ codec: "aac", bitrate: 192000 });
+				output.addAudioTrack(source);
+				await output.start();
+				await source.add(buffer);
+				source.close();
+				await output.finalize();
+				const bytes = new Uint8Array(output.target.buffer);
+				const input = new Input({
+					source: new BufferSource(bytes),
+					formats: ALL_FORMATS,
+				});
+				try {
+					const track = await input.getPrimaryAudioTrack();
+					return {
+						native,
+						available: await canEncodeAudio("aac"),
+						codec: track.codec,
+						duration: await input.computeDuration(),
+						sampleRate: track.sampleRate,
+						numberOfChannels: track.numberOfChannels,
+						mp4: btoa(
+							Array.from(bytes, (byte) => String.fromCharCode(byte)).join(""),
+						),
+					};
+				} finally {
+					input.dispose();
+				}
+			})().then(
+				(result) => ({ result }),
+				(error) => ({ error: error.stack || error.message || String(error) }),
+			);
+		</script>
+	</body>
+</html>
