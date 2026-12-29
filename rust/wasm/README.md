@@ -13,11 +13,12 @@ npm install opencut-wasm
 ```ts
 import { formatTimecode, mediaTimeFromSeconds } from "opencut-wasm";
 
-const ticks = mediaTimeFromSeconds(1.5);
-const label = formatTimecode({ ticks });
+const time = mediaTimeFromSeconds({ seconds: 1.5 });
+if (time === undefined) throw new Error("Invalid media time");
+const label = formatTimecode({ time }); // "00:00:01:50"
 ```
 
-All exports are documented in the [TypeScript definitions](./opencut_wasm.d.ts).
+See `opencut_wasm.d.ts` in the installed package for all exports.
 
 ## Source
 
