@@ -30,6 +30,8 @@ Desktop uses the crates directly as Cargo dependencies.
 
 ## Testing
 
+From the repository root, run the tests for the `time` crate. To test another crate, replace `time` with its package name.
+
 ```bash
-cargo test -p <crate>
+cargo test -p time
 ```
